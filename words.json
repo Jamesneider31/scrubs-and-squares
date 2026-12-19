@@ -1,158 +1,170 @@
 [
   {
-    "word": "GRAVIDA",
-    "clue": "The number of times a woman has been pregnant, regardless of outcome",
-    "rationale": "Charted alongside para (e.g. \"G3P2\") to summarize a patient's obstetric history at a glance.",
-    "topic": "Maternal/Newborn"
+    "word": "EPIGLOTTITIS",
+    "clue": "Airway emergency in a child who is drooling, leaning forward, and sitting in a tripod position",
+    "rationale": "Never use a tongue depressor or force a throat exam -- it can trigger complete airway obstruction. Prepare for possible intubation.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "MULTIGRAVIDA",
-    "clue": "Term for a woman who has been pregnant more than once",
-    "rationale": "Contrast with primigravida (first pregnancy) -- labor often progresses faster in multigravidas.",
-    "topic": "Maternal/Newborn"
+    "word": "INTUSSUSCEPTION",
+    "clue": "Bowel telescoping into itself, causing sudden colicky pain and 'currant jelly' stools",
+    "rationale": "Classically seen between 3 months and 3 years; an air or barium enema is both diagnostic and often therapeutic.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "NULLIPARA",
-    "clue": "Term for a woman who has not carried a pregnancy past 20 weeks",
-    "rationale": "Distinguishes obstetric history from gravida -- para counts births, not pregnancies.",
-    "topic": "Maternal/Newborn"
+    "word": "PYLORIC",
+    "clue": "___ stenosis: projectile vomiting and an olive-shaped abdominal mass in an infant",
+    "rationale": "Infants stay hungry after vomiting. Watch for dehydration and metabolic alkalosis; treatment is surgical (pyloromyotomy).",
+    "topic": "Pediatrics"
   },
   {
-    "word": "APGAR",
-    "clue": "Newborn scoring system checked at 1 and 5 minutes after birth",
-    "rationale": "Scores Appearance, Pulse, Grimace, Activity, and Respiration on a 0-2 scale each.",
-    "topic": "Maternal/Newborn"
+    "word": "KAWASAKI",
+    "clue": "Disease with a strawberry tongue, prolonged fever, and risk of coronary artery aneurysms",
+    "rationale": "Treated with IVIG and aspirin -- one of the few times aspirin is given to a child.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "LOCHIA",
-    "clue": "Postpartum vaginal discharge, tracked as it changes color over weeks",
-    "rationale": "Progresses rubra (red) to serosa (pink-brown) to alba (yellowish-white); a return to rubra can signal a problem.",
-    "topic": "Maternal/Newborn"
+    "word": "CROUP",
+    "clue": "Viral illness with a barking, seal-like cough and inspiratory stridor",
+    "rationale": "Cool mist and dexamethasone help; racemic epinephrine is used for severe stridor. Keep the child calm -- crying worsens the obstruction.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "FUNDUS",
-    "clue": "The top of the uterus, palpated after birth to check involution",
-    "rationale": "Should be firm and midline; a boggy fundus is an early sign of postpartum hemorrhage.",
-    "topic": "Maternal/Newborn"
+    "word": "BRONCHIOLITIS",
+    "clue": "Infant lower airway infection, most often from RSV, with wheezing and nasal flaring",
+    "rationale": "Care is supportive: suction, hydration, and oxygen as needed. Contact precautions prevent spread.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "INVOLUTION",
-    "clue": "The process of the uterus shrinking back to its pre-pregnancy size",
-    "rationale": "Delayed involution (subinvolution) is often linked to retained placental fragments or infection.",
-    "topic": "Maternal/Newborn"
+    "word": "FONTANELLE",
+    "clue": "A sunken one in an infant suggests dehydration; a bulging one can signal raised intracranial pressure",
+    "rationale": "Assess it while the infant is calm and upright -- crying naturally makes it bulge.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "COLOSTRUM",
-    "clue": "The thick, antibody-rich first milk produced before mature breast milk",
-    "rationale": "Especially high in IgA, giving the newborn passive immunity in the first days of life.",
-    "topic": "Maternal/Newborn"
+    "word": "PHENYLKETONURIA",
+    "clue": "Inherited disorder screened for at birth that requires limiting phenylalanine",
+    "rationale": "Avoid aspartame and high-protein foods. Untreated, it causes intellectual disability.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "PREECLAMPSIA",
-    "clue": "Pregnancy complication marked by new hypertension plus proteinuria",
-    "rationale": "Watch for the danger signs: severe headache, visual changes, and epigastric pain -- possible progression to eclampsia.",
-    "topic": "Maternal/Newborn"
+    "word": "HYDROCEPHALUS",
+    "clue": "Excess cerebrospinal fluid; infants may show an enlarging head and 'sunsetting' eyes",
+    "rationale": "Often treated with a ventriculoperitoneal shunt. Watch for malfunction: vomiting, irritability, and lethargy.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "ECLAMPSIA",
-    "clue": "The onset of seizures in a patient with preeclampsia",
-    "rationale": "Magnesium sulfate is the go-to prophylaxis and treatment; watch for signs of toxicity like absent deep tendon reflexes.",
-    "topic": "Maternal/Newborn"
+    "word": "SPINA BIFIDA",
+    "clue": "Neural tube defect where the spinal column doesn't close fully (two words)",
+    "rationale": "These children are at high risk for latex allergy, so use latex-free supplies from birth. Folic acid before pregnancy helps prevent it.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "MECONIUM",
-    "clue": "A newborn's first, dark and tarry stool",
-    "rationale": "Meconium-stained amniotic fluid before birth can signal fetal distress and raises aspiration risk.",
-    "topic": "Maternal/Newborn"
+    "word": "TONSILLECTOMY",
+    "clue": "Surgery after which frequent swallowing can signal bleeding",
+    "rationale": "Offer cool, non-red liquids and avoid straws; red fluids can be mistaken for blood.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "VERNIX",
-    "clue": "The white, waxy coating protecting a newborn's skin in utero",
-    "rationale": "More abundant in preterm infants; not always fully wiped away since it has some antimicrobial benefit.",
-    "topic": "Maternal/Newborn"
+    "word": "AMBLYOPIA",
+    "clue": "Reduced vision from poor visual development in one eye, often called 'lazy eye'",
+    "rationale": "Early treatment with patching of the stronger eye matters because vision develops most in early childhood.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "PLACENTA",
-    "clue": "The organ that exchanges nutrients and waste between mother and fetus",
-    "rationale": "Delivered after the baby in the \"third stage\" of labor; retained fragments raise hemorrhage risk.",
-    "topic": "Maternal/Newborn"
+    "word": "STRABISMUS",
+    "clue": "Misalignment of the eyes, treated with patching or surgery",
+    "rationale": "Untreated, it can lead to amblyopia. Vision is screened at routine well-child visits.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "AMNIOTIC",
-    "clue": "Type of fluid-filled sac that cushions the fetus",
-    "rationale": "Its rupture (\"water breaking\") can happen before or during labor and is checked for color, odor, and amount.",
-    "topic": "Maternal/Newborn"
+    "word": "HEMOPHILIA",
+    "clue": "Inherited bleeding disorder in which clotting factor VIII or IX is missing",
+    "rationale": "Avoid IM injections, aspirin, and NSAIDs. Apply pressure and rest/ice/elevate for joint bleeds.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "TERATOGEN",
-    "clue": "Any substance that can cause a birth defect in a developing fetus",
-    "rationale": "Alcohol, certain medications, and some infections are common examples counseled against in prenatal visits.",
-    "topic": "Maternal/Newborn"
+    "word": "LEUKEMIA",
+    "clue": "Most common childhood cancer; the acute lymphoblastic type is the most common form",
+    "rationale": "Low white cells raise infection risk and low platelets raise bleeding risk: strict handwashing, no rectal temperatures.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "DYSTOCIA",
-    "clue": "Term for difficult or abnormally slow labor",
-    "rationale": "Shoulder dystocia specifically is an obstetric emergency requiring maneuvers like McRoberts positioning.",
-    "topic": "Maternal/Newborn"
+    "word": "NEPHROTIC",
+    "clue": "___ syndrome: heavy proteinuria, low albumin, and edema in children",
+    "rationale": "Weigh daily and watch for periorbital swelling and infection. Corticosteroids are first-line treatment.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "HEMORRHAGE",
-    "clue": "The leading cause of maternal death in the postpartum period",
-    "rationale": "Uterine atony (a fundus that won't stay firm) is the most common cause -- fundal massage is first-line.",
-    "topic": "Maternal/Newborn"
+    "word": "CELIAC",
+    "clue": "Immune reaction to gluten found in wheat, barley, and rye",
+    "rationale": "Treatment is a lifelong gluten-free diet. Rice and corn are safe grains.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "HYPOGLYCEMIA",
-    "clue": "Low blood sugar risk newborns of diabetic mothers are watched for",
-    "rationale": "The baby's own insulin production stays high right after birth even though the maternal glucose supply is gone.",
-    "topic": "Maternal/Newborn"
+    "word": "ENURESIS",
+    "clue": "Medical term for bedwetting",
+    "rationale": "Not usually a concern until after age 5 or 6. Rule out UTI or diabetes, and avoid shaming the child.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "KERNICTERUS",
-    "clue": "Type of brain damage that can result from severe, untreated newborn jaundice",
-    "rationale": "The reason bilirubin levels are tracked closely and phototherapy is started early when levels climb.",
-    "topic": "Maternal/Newborn"
+    "word": "SCOLIOSIS",
+    "clue": "Lateral curvature of the spine, often caught on school screening in adolescents",
+    "rationale": "Screen with the forward bend test (Adams test). Bracing is used for moderate curves.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "SURFACTANT",
-    "clue": "Substance that keeps a newborn's tiny air sacs from collapsing",
-    "rationale": "Often deficient in premature infants, leading to respiratory distress syndrome.",
-    "topic": "Maternal/Newborn"
+    "word": "ANAPHYLAXIS",
+    "clue": "Life-threatening allergic reaction treated first with epinephrine",
+    "rationale": "Give IM epinephrine immediately in the outer thigh, then call for help and monitor the airway.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "QUICKENING",
-    "clue": "Term for the mother's first perceived fetal movements",
-    "rationale": "Typically felt around 16-20 weeks -- earlier in multigravidas than in a first pregnancy.",
-    "topic": "Maternal/Newborn"
+    "word": "COLIC",
+    "clue": "Intense, inconsolable crying in an otherwise healthy infant, often in the evening",
+    "rationale": "Usually starts around 2 to 3 weeks and resolves by 3 to 4 months. Reassure parents and teach soothing techniques.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "STRIAE",
-    "clue": "The clinical term for stretch marks that can appear during pregnancy",
-    "rationale": "Caused by rapid stretching of the skin's connective tissue as the abdomen grows.",
-    "topic": "Maternal/Newborn"
+    "word": "TETRALOGY",
+    "clue": "___ of Fallot: a congenital heart defect with four abnormalities",
+    "rationale": "During a 'tet spell', place the child in the knee-chest position and give oxygen.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "EPISIOTOMY",
-    "clue": "A surgical incision sometimes made to enlarge the vaginal opening for delivery",
-    "rationale": "Postpartum care of the site follows the same principles as any perineal laceration: ice, peri care, and pain control.",
-    "topic": "Maternal/Newborn"
+    "word": "CYANOSIS",
+    "clue": "Bluish skin color; blue hands and feet alone (acrocyanosis) can be normal in a newborn",
+    "rationale": "Blue lips or mucous membranes (central cyanosis) is never normal and needs prompt evaluation.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "UMBILICAL",
-    "clue": "Type of cord that connects the fetus to the placenta",
-    "rationale": "Checked immediately after birth for three vessels -- two arteries and one vein; fewer can signal other anomalies.",
-    "topic": "Maternal/Newborn"
+    "word": "PERTUSSIS",
+    "clue": "Bacterial infection known as whooping cough",
+    "rationale": "Prevented by the DTaP series in childhood; Tdap is given during each pregnancy to protect the newborn.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "ENGORGEMENT",
-    "clue": "Painful breast swelling that can occur as milk supply comes in",
-    "rationale": "Frequent feeding or pumping is the main relief; distinguished from mastitis, which involves fever and redness.",
-    "topic": "Maternal/Newborn"
+    "word": "VARICELLA",
+    "clue": "Virus that causes chickenpox",
+    "rationale": "Needs airborne plus contact precautions. Avoid aspirin in children with viral illness because of Reye syndrome.",
+    "topic": "Pediatrics"
   },
   {
-    "word": "CERVIX",
-    "clue": "The part of the uterus that dilates and effaces during labor",
-    "rationale": "Labor progress is tracked by how many centimeters it's dilated and what percentage effaced.",
-    "topic": "Maternal/Newborn"
+    "word": "ASTHMA",
+    "clue": "Chronic airway disease with wheezing; albuterol is the rescue medication",
+    "rationale": "Peak flow monitoring helps track control, and teaching trigger avoidance is a core nursing role.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "IMMUNIZATION",
+    "clue": "Giving a vaccine to build protection against disease",
+    "rationale": "Mild illness with low-grade fever is generally not a reason to delay. A severe allergic reaction to a prior dose is a contraindication.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ROTAVIRUS",
+    "clue": "Common cause of severe infant diarrhea, prevented by an oral vaccine",
+    "rationale": "The vaccine is given by mouth in infancy. Watch for dehydration with any severe diarrhea.",
+    "topic": "Pediatrics"
   }
 ]
