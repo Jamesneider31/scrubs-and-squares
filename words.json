@@ -1,170 +1,170 @@
 [
   {
-    "word": "EPIGLOTTITIS",
-    "clue": "Airway emergency in a child who is drooling, leaning forward, and sitting in a tripod position",
-    "rationale": "Never use a tongue depressor or force a throat exam -- it can trigger complete airway obstruction. Prepare for possible intubation.",
-    "topic": "Pediatrics"
+    "word": "STAT",
+    "clue": "Nursing shorthand on an order meaning \"immediately\"",
+    "rationale": "From the Latin statim \u2014 a STAT order means you act now, before anything else on your list.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "INTUSSUSCEPTION",
-    "clue": "Bowel telescoping into itself, causing sudden colicky pain and 'currant jelly' stools",
-    "rationale": "Classically seen between 3 months and 3 years; an air or barium enema is both diagnostic and often therapeutic.",
-    "topic": "Pediatrics"
+    "word": "TRIAGE",
+    "clue": "Sorting patients by urgency, as in the ED or a disaster response",
+    "rationale": "Remember the ESI (Emergency Severity Index) 1-5 scale \u2014 the lower the number, the higher the priority.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "PYLORIC",
-    "clue": "___ stenosis: projectile vomiting and an olive-shaped abdominal mass in an infant",
-    "rationale": "Infants stay hungry after vomiting. Watch for dehydration and metabolic alkalosis; treatment is surgical (pyloromyotomy).",
-    "topic": "Pediatrics"
+    "word": "SEPSIS",
+    "clue": "Life-threatening organ dysfunction caused by a dysregulated response to infection",
+    "rationale": "Use a quick qSOFA check \u2014 altered mental status, low blood pressure, fast respirations \u2014 two of three should raise suspicion.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "KAWASAKI",
-    "clue": "Disease with a strawberry tongue, prolonged fever, and risk of coronary artery aneurysms",
-    "rationale": "Treated with IVIG and aspirin -- one of the few times aspirin is given to a child.",
-    "topic": "Pediatrics"
+    "word": "EDEMA",
+    "clue": "Swelling caused by fluid buildup in the tissues",
+    "rationale": "Pitting edema is graded 1+ to 4+ by how long the indentation lasts after you press.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "CROUP",
-    "clue": "Viral illness with a barking, seal-like cough and inspiratory stridor",
-    "rationale": "Cool mist and dexamethasone help; racemic epinephrine is used for severe stridor. Keep the child calm -- crying worsens the obstruction.",
-    "topic": "Pediatrics"
+    "word": "PALLOR",
+    "clue": "Abnormal paleness of the skin, often a sign of poor perfusion or anemia",
+    "rationale": "In darker-skinned patients, check the mucous membranes and nail beds \u2014 pallor is easy to miss on the face alone.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "BRONCHIOLITIS",
-    "clue": "Infant lower airway infection, most often from RSV, with wheezing and nasal flaring",
-    "rationale": "Care is supportive: suction, hydration, and oxygen as needed. Contact precautions prevent spread.",
-    "topic": "Pediatrics"
+    "word": "ANEMIA",
+    "clue": "Low red blood cell count or hemoglobin that causes fatigue and pallor",
+    "rationale": "Know the normal hemoglobin range (roughly 12-16 g/dL for women, 14-18 for men) so a low result jumps out on a lab panel.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "FONTANELLE",
-    "clue": "A sunken one in an infant suggests dehydration; a bulging one can signal raised intracranial pressure",
-    "rationale": "Assess it while the infant is calm and upright -- crying naturally makes it bulge.",
-    "topic": "Pediatrics"
+    "word": "EMESIS",
+    "clue": "Clinical term for vomiting",
+    "rationale": "Coffee-ground emesis means old, partially digested blood \u2014 think upper GI bleed.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "PHENYLKETONURIA",
-    "clue": "Inherited disorder screened for at birth that requires limiting phenylalanine",
-    "rationale": "Avoid aspartame and high-protein foods. Untreated, it causes intellectual disability.",
-    "topic": "Pediatrics"
+    "word": "EUPNEA",
+    "clue": "Normal, easy, unlabored breathing",
+    "rationale": "The \"eu-\" prefix means \"good\" or \"normal\" \u2014 the same root as euphoria.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "HYDROCEPHALUS",
-    "clue": "Excess cerebrospinal fluid; infants may show an enlarging head and 'sunsetting' eyes",
-    "rationale": "Often treated with a ventriculoperitoneal shunt. Watch for malfunction: vomiting, irritability, and lethargy.",
-    "topic": "Pediatrics"
+    "word": "LOCHIA",
+    "clue": "Postpartum vaginal discharge as the uterus sheds its lining",
+    "rationale": "It progresses rubra to serosa to alba \u2014 bright red, then pink-brown, then whitish-yellow.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "SPINA BIFIDA",
-    "clue": "Neural tube defect where the spinal column doesn't close fully (two words)",
-    "rationale": "These children are at high risk for latex allergy, so use latex-free supplies from birth. Folic acid before pregnancy helps prevent it.",
-    "topic": "Pediatrics"
+    "word": "COLOSTRUM",
+    "clue": "The thick, antibody-rich first milk a new mother produces",
+    "rationale": "Nicknamed \"liquid gold\" for the IgA antibodies it passes straight to the newborn.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "TONSILLECTOMY",
-    "clue": "Surgery after which frequent swallowing can signal bleeding",
-    "rationale": "Offer cool, non-red liquids and avoid straws; red fluids can be mistaken for blood.",
-    "topic": "Pediatrics"
+    "word": "EPISIOTOMY",
+    "clue": "Surgical incision of the perineum to enlarge the vaginal opening for delivery",
+    "rationale": "Ice for the first 24 hours, then warm sitz baths after, to manage the swelling and pain.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "AMBLYOPIA",
-    "clue": "Reduced vision from poor visual development in one eye, often called 'lazy eye'",
-    "rationale": "Early treatment with patching of the stronger eye matters because vision develops most in early childhood.",
-    "topic": "Pediatrics"
+    "word": "PREECLAMPSIA",
+    "clue": "New-onset hypertension with proteinuria after 20 weeks gestation",
+    "rationale": "Watch for the classic triad plus a severe headache or visual changes \u2014 it can progress to eclampsia.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "STRABISMUS",
-    "clue": "Misalignment of the eyes, treated with patching or surgery",
-    "rationale": "Untreated, it can lead to amblyopia. Vision is screened at routine well-child visits.",
-    "topic": "Pediatrics"
+    "word": "ECLAMPSIA",
+    "clue": "Onset of seizures in a woman with preeclampsia",
+    "rationale": "Magnesium sulfate prevents and treats the seizures \u2014 watch for loss of deep tendon reflexes as a sign of toxicity.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "HEMOPHILIA",
-    "clue": "Inherited bleeding disorder in which clotting factor VIII or IX is missing",
-    "rationale": "Avoid IM injections, aspirin, and NSAIDs. Apply pressure and rest/ice/elevate for joint bleeds.",
-    "topic": "Pediatrics"
+    "word": "TACHYCARDIA",
+    "clue": "Heart rate above 100 beats per minute in an adult",
+    "rationale": "\"Tachy\" means fast and \"brady\" means slow \u2014 easy to mix up under pressure, so say them out loud.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "LEUKEMIA",
-    "clue": "Most common childhood cancer; the acute lymphoblastic type is the most common form",
-    "rationale": "Low white cells raise infection risk and low platelets raise bleeding risk: strict handwashing, no rectal temperatures.",
-    "topic": "Pediatrics"
+    "word": "BRADYCARDIA",
+    "clue": "Heart rate below 60 beats per minute in an adult",
+    "rationale": "Can be normal in a well-conditioned athlete, so always correlate with symptoms before treating the number.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "NEPHROTIC",
-    "clue": "___ syndrome: heavy proteinuria, low albumin, and edema in children",
-    "rationale": "Weigh daily and watch for periorbital swelling and infection. Corticosteroids are first-line treatment.",
-    "topic": "Pediatrics"
+    "word": "HYPOKALEMIA",
+    "clue": "Low blood potassium level that risks dangerous arrhythmias",
+    "rationale": "Watch for flattened T waves and U waves on the ECG, and never push IV potassium.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "CELIAC",
-    "clue": "Immune reaction to gluten found in wheat, barley, and rye",
-    "rationale": "Treatment is a lifelong gluten-free diet. Rice and corn are safe grains.",
-    "topic": "Pediatrics"
+    "word": "HYPERKALEMIA",
+    "clue": "High blood potassium level that can cause peaked T waves",
+    "rationale": "Calcium gluconate stabilizes the cardiac membrane first, then insulin and dextrose shift potassium into the cells.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "ENURESIS",
-    "clue": "Medical term for bedwetting",
-    "rationale": "Not usually a concern until after age 5 or 6. Rule out UTI or diabetes, and avoid shaming the child.",
-    "topic": "Pediatrics"
+    "word": "HYPONATREMIA",
+    "clue": "Low blood sodium level that can cause confusion and seizures",
+    "rationale": "Correct it slowly \u2014 rapid correction risks osmotic demyelination syndrome.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "SCOLIOSIS",
-    "clue": "Lateral curvature of the spine, often caught on school screening in adolescents",
-    "rationale": "Screen with the forward bend test (Adams test). Bracing is used for moderate curves.",
-    "topic": "Pediatrics"
+    "word": "NOSOCOMIAL",
+    "clue": "Describes an infection acquired in a healthcare setting",
+    "rationale": "Hand hygiene before and after every patient contact is still the single best defense.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "ANAPHYLAXIS",
-    "clue": "Life-threatening allergic reaction treated first with epinephrine",
-    "rationale": "Give IM epinephrine immediately in the outer thigh, then call for help and monitor the airway.",
-    "topic": "Pediatrics"
+    "word": "ASEPSIS",
+    "clue": "The absence of disease-causing microorganisms, the goal of sterile technique",
+    "rationale": "Surgical asepsis (\"sterile technique\") is a higher bar than the medical asepsis of routine handwashing.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "COLIC",
-    "clue": "Intense, inconsolable crying in an otherwise healthy infant, often in the evening",
-    "rationale": "Usually starts around 2 to 3 weeks and resolves by 3 to 4 months. Reassure parents and teach soothing techniques.",
-    "topic": "Pediatrics"
+    "word": "ISOLATION",
+    "clue": "Precautions that separate a patient with a transmissible infection from others",
+    "rationale": "Match the precaution to the route of spread \u2014 airborne, droplet, or contact.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "TETRALOGY",
-    "clue": "___ of Fallot: a congenital heart defect with four abnormalities",
-    "rationale": "During a 'tet spell', place the child in the knee-chest position and give oxygen.",
-    "topic": "Pediatrics"
+    "word": "DELIRIUM",
+    "clue": "Acute, fluctuating confusion often caused by an underlying medical problem",
+    "rationale": "Unlike dementia, delirium has a sudden onset and is often reversible once the cause is treated.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "CYANOSIS",
-    "clue": "Bluish skin color; blue hands and feet alone (acrocyanosis) can be normal in a newborn",
-    "rationale": "Blue lips or mucous membranes (central cyanosis) is never normal and needs prompt evaluation.",
-    "topic": "Pediatrics"
+    "word": "PSYCHOSIS",
+    "clue": "A break from reality marked by hallucinations or delusions",
+    "rationale": "Always rule out a medical cause, like substance use or hypoxia, before assuming a purely psychiatric origin.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "PERTUSSIS",
-    "clue": "Bacterial infection known as whooping cough",
-    "rationale": "Prevented by the DTaP series in childhood; Tdap is given during each pregnancy to protect the newborn.",
-    "topic": "Pediatrics"
+    "word": "DELEGATION",
+    "clue": "Assigning a nursing task to another qualified team member while keeping accountability",
+    "rationale": "The RN can delegate the task but never the responsibility for the outcome.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "VARICELLA",
-    "clue": "Virus that causes chickenpox",
-    "rationale": "Needs airborne plus contact precautions. Avoid aspirin in children with viral illness because of Reye syndrome.",
-    "topic": "Pediatrics"
+    "word": "ORTHOPNEA",
+    "clue": "Shortness of breath that worsens when lying flat",
+    "rationale": "Ask how many pillows the patient sleeps on \u2014 more pillows often means worsening heart failure.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "ASTHMA",
-    "clue": "Chronic airway disease with wheezing; albuterol is the rescue medication",
-    "rationale": "Peak flow monitoring helps track control, and teaching trigger avoidance is a core nursing role.",
-    "topic": "Pediatrics"
+    "word": "WARFARIN",
+    "clue": "Oral anticoagulant that requires regular INR monitoring",
+    "rationale": "Its antidote is vitamin K, and it interacts with vitamin K-rich foods like leafy greens.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "IMMUNIZATION",
-    "clue": "Giving a vaccine to build protection against disease",
-    "rationale": "Mild illness with low-grade fever is generally not a reason to delay. A severe allergic reaction to a prior dose is a contraindication.",
-    "topic": "Pediatrics"
+    "word": "HEPARIN",
+    "clue": "Anticoagulant monitored with aPTT, given IV or subcutaneously",
+    "rationale": "Protamine sulfate is the antidote if bleeding becomes a problem.",
+    "topic": "Mixed Review"
   },
   {
-    "word": "ROTAVIRUS",
-    "clue": "Common cause of severe infant diarrhea, prevented by an oral vaccine",
-    "rationale": "The vaccine is given by mouth in infancy. Watch for dehydration with any severe diarrhea.",
-    "topic": "Pediatrics"
+    "word": "NALOXONE",
+    "clue": "Opioid antagonist given to reverse an overdose",
+    "rationale": "It wears off faster than many opioids, so watch for the patient to re-sedate and need another dose.",
+    "topic": "Mixed Review"
   }
 ]
