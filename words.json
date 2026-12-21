@@ -1,170 +1,176 @@
 [
   {
-    "word": "STAT",
-    "clue": "Nursing shorthand on an order meaning \"immediately\"",
-    "rationale": "From the Latin statim \u2014 a STAT order means you act now, before anything else on your list.",
-    "topic": "Mixed Review"
+    "word": "STATIN",
+    "clue": "Drug class ending in \"-statin\" that lowers LDL cholesterol by blocking an enzyme in the liver",
+    "rationale": "Report unexplained muscle pain promptly \u2014 it can signal rhabdomyolysis, a rare but serious statin complication.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "TRIAGE",
-    "clue": "Sorting patients by urgency, as in the ED or a disaster response",
-    "rationale": "Remember the ESI (Emergency Severity Index) 1-5 scale \u2014 the lower the number, the higher the priority.",
-    "topic": "Mixed Review"
+    "word": "OPIOID",
+    "clue": "Analgesic class, like morphine, that requires checking respiratory rate before each dose",
+    "rationale": "Always assess respirations first \u2014 hold the dose and notify the provider if the rate drops below 12/min.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "SEPSIS",
-    "clue": "Life-threatening organ dysfunction caused by a dysregulated response to infection",
-    "rationale": "Use a quick qSOFA check \u2014 altered mental status, low blood pressure, fast respirations \u2014 two of three should raise suspicion.",
-    "topic": "Mixed Review"
+    "word": "BOLUS",
+    "clue": "A concentrated dose of medication or fluid given rapidly all at once, rather than slowly over time",
+    "rationale": "Unlike a continuous infusion, a bolus is pushed quickly \u2014 know the safe rate to avoid toxicity.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "EDEMA",
-    "clue": "Swelling caused by fluid buildup in the tissues",
-    "rationale": "Pitting edema is graded 1+ to 4+ by how long the indentation lasts after you press.",
-    "topic": "Mixed Review"
+    "word": "TITRATE",
+    "clue": "To gradually adjust a drug dose up or down based on the patient's response",
+    "rationale": "Vasoactive drips like dopamine are titrated to a target blood pressure, not infused at a fixed rate.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "PALLOR",
-    "clue": "Abnormal paleness of the skin, often a sign of poor perfusion or anemia",
-    "rationale": "In darker-skinned patients, check the mucous membranes and nail beds \u2014 pallor is easy to miss on the face alone.",
-    "topic": "Mixed Review"
+    "word": "ANTACID",
+    "clue": "Medication that neutralizes stomach acid; separate from other oral drugs by 1-2 hours",
+    "rationale": "These can bind and reduce absorption of many other drugs, so timing apart from other meds matters.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "ANEMIA",
-    "clue": "Low red blood cell count or hemoglobin that causes fatigue and pallor",
-    "rationale": "Know the normal hemoglobin range (roughly 12-16 g/dL for women, 14-18 for men) so a low result jumps out on a lab panel.",
-    "topic": "Mixed Review"
+    "word": "AGONIST",
+    "clue": "A drug that binds a receptor and activates it, producing the same effect as the body's own chemical",
+    "rationale": "Contrast with an antagonist, which occupies the receptor but blocks the effect instead.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "EMESIS",
-    "clue": "Clinical term for vomiting",
-    "rationale": "Coffee-ground emesis means old, partially digested blood \u2014 think upper GI bleed.",
-    "topic": "Mixed Review"
+    "word": "SEDATIVE",
+    "clue": "Drug class that depresses CNS activity to calm a patient; use cautiously with opioids",
+    "rationale": "Combining sedatives with opioids compounds respiratory depression risk.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "EUPNEA",
-    "clue": "Normal, easy, unlabored breathing",
-    "rationale": "The \"eu-\" prefix means \"good\" or \"normal\" \u2014 the same root as euphoria.",
-    "topic": "Mixed Review"
+    "word": "TOXICITY",
+    "clue": "The point at which a drug's level in the body causes harmful effects rather than therapeutic ones",
+    "rationale": "Narrow therapeutic index drugs like digoxin need level monitoring to catch toxicity early.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "LOCHIA",
-    "clue": "Postpartum vaginal discharge as the uterus sheds its lining",
-    "rationale": "It progresses rubra to serosa to alba \u2014 bright red, then pink-brown, then whitish-yellow.",
-    "topic": "Mixed Review"
+    "word": "OVERDOSE",
+    "clue": "Taking more of a substance than the body can safely metabolize, intentionally or by error",
+    "rationale": "Know the antidotes for common overdoses \u2014 acetaminophen's is N-acetylcysteine.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "COLOSTRUM",
-    "clue": "The thick, antibody-rich first milk a new mother produces",
-    "rationale": "Nicknamed \"liquid gold\" for the IgA antibodies it passes straight to the newborn.",
-    "topic": "Mixed Review"
+    "word": "ANTIDOTE",
+    "clue": "A substance given to counteract the toxic effects of another drug",
+    "rationale": "Memorize the big three: naloxone for opioids, flumazenil for benzodiazepines, protamine for heparin.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "EPISIOTOMY",
-    "clue": "Surgical incision of the perineum to enlarge the vaginal opening for delivery",
-    "rationale": "Ice for the first 24 hours, then warm sitz baths after, to manage the swelling and pain.",
-    "topic": "Mixed Review"
+    "word": "EFFICACY",
+    "clue": "The maximum therapeutic effect a drug can produce, regardless of dose",
+    "rationale": "A drug can be very potent yet have low efficacy \u2014 potency and efficacy are not the same thing.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "PREECLAMPSIA",
-    "clue": "New-onset hypertension with proteinuria after 20 weeks gestation",
-    "rationale": "Watch for the classic triad plus a severe headache or visual changes \u2014 it can progress to eclampsia.",
-    "topic": "Mixed Review"
+    "word": "INSULIN",
+    "clue": "Hormone-based drug that lowers blood glucose by helping cells take up sugar",
+    "rationale": "Rotate injection sites and watch for hypoglycemia symptoms after rapid-acting doses.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "ECLAMPSIA",
-    "clue": "Onset of seizures in a woman with preeclampsia",
-    "rationale": "Magnesium sulfate prevents and treats the seizures \u2014 watch for loss of deep tendon reflexes as a sign of toxicity.",
-    "topic": "Mixed Review"
+    "word": "STEROID",
+    "clue": "Anti-inflammatory drug class, like prednisone, that must be tapered rather than stopped abruptly",
+    "rationale": "Abrupt discontinuation risks adrenal crisis because the drug suppresses the body's own cortisol production.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "TACHYCARDIA",
-    "clue": "Heart rate above 100 beats per minute in an adult",
-    "rationale": "\"Tachy\" means fast and \"brady\" means slow \u2014 easy to mix up under pressure, so say them out loud.",
-    "topic": "Mixed Review"
+    "word": "NARCOTIC",
+    "clue": "Older term for an opioid analgesic; a controlled substance with strict documentation rules",
+    "rationale": "Wasting a narcotic always requires a witness and double documentation per facility policy.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "BRADYCARDIA",
-    "clue": "Heart rate below 60 beats per minute in an adult",
-    "rationale": "Can be normal in a well-conditioned athlete, so always correlate with symptoms before treating the number.",
-    "topic": "Mixed Review"
+    "word": "ONSET",
+    "clue": "The time it takes a drug to begin producing a measurable effect after administration",
+    "rationale": "A rapid-onset drug like IV naloxone can reverse an overdose within minutes.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "HYPOKALEMIA",
-    "clue": "Low blood potassium level that risks dangerous arrhythmias",
-    "rationale": "Watch for flattened T waves and U waves on the ECG, and never push IV potassium.",
-    "topic": "Mixed Review"
+    "word": "TROUGH",
+    "clue": "The lowest blood level of a drug, drawn right before the next dose to check for accumulation",
+    "rationale": "For vancomycin, a trough level that's too high signals risk of nephrotoxicity.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "HYPERKALEMIA",
-    "clue": "High blood potassium level that can cause peaked T waves",
-    "rationale": "Calcium gluconate stabilizes the cardiac membrane first, then insulin and dextrose shift potassium into the cells.",
-    "topic": "Mixed Review"
+    "word": "CLEARANCE",
+    "clue": "The rate at which the body removes a drug, largely via the kidneys or liver",
+    "rationale": "Reduced renal clearance in older adults is why many drug doses start lower and go slower.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "HYPONATREMIA",
-    "clue": "Low blood sodium level that can cause confusion and seizures",
-    "rationale": "Correct it slowly \u2014 rapid correction risks osmotic demyelination syndrome.",
-    "topic": "Mixed Review"
+    "word": "EXCRETION",
+    "clue": "The final pharmacokinetic phase, in which a drug and its metabolites leave the body",
+    "rationale": "Most drugs exit through the kidneys, so renal function directly affects dosing safety.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "NOSOCOMIAL",
-    "clue": "Describes an infection acquired in a healthcare setting",
-    "rationale": "Hand hygiene before and after every patient contact is still the single best defense.",
-    "topic": "Mixed Review"
+    "word": "ABSORPTION",
+    "clue": "The pharmacokinetic phase describing how a drug moves from its site of administration into the bloodstream",
+    "rationale": "Taking a drug with food can slow absorption, delaying but not necessarily reducing its effect.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "ASEPSIS",
-    "clue": "The absence of disease-causing microorganisms, the goal of sterile technique",
-    "rationale": "Surgical asepsis (\"sterile technique\") is a higher bar than the medical asepsis of routine handwashing.",
-    "topic": "Mixed Review"
+    "word": "METABOLISM",
+    "clue": "The process, mostly in the liver, that chemically transforms a drug before it's eliminated",
+    "rationale": "Grapefruit juice inhibits a key liver enzyme, raising blood levels of many metabolized drugs.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "ISOLATION",
-    "clue": "Precautions that separate a patient with a transmissible infection from others",
-    "rationale": "Match the precaution to the route of spread \u2014 airborne, droplet, or contact.",
-    "topic": "Mixed Review"
+    "word": "ANTIEMETIC",
+    "clue": "Drug class given to prevent or treat nausea and vomiting, such as ondansetron",
+    "rationale": "Ondansetron can prolong the QT interval, so an ECG check matters for at-risk patients.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "DELIRIUM",
-    "clue": "Acute, fluctuating confusion often caused by an underlying medical problem",
-    "rationale": "Unlike dementia, delirium has a sudden onset and is often reversible once the cause is treated.",
-    "topic": "Mixed Review"
+    "word": "ANTIPYRETIC",
+    "clue": "Drug class, such as acetaminophen, given specifically to reduce fever",
+    "rationale": "Exceeding the daily acetaminophen limit risks hepatotoxicity, even from combined OTC products.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "PSYCHOSIS",
-    "clue": "A break from reality marked by hallucinations or delusions",
-    "rationale": "Always rule out a medical cause, like substance use or hypoxia, before assuming a purely psychiatric origin.",
-    "topic": "Mixed Review"
+    "word": "TERATOGENIC",
+    "clue": "Describes a drug capable of causing birth defects if taken during pregnancy",
+    "rationale": "Always verify pregnancy status before giving a known teratogenic drug like isotretinoin.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "DELEGATION",
-    "clue": "Assigning a nursing task to another qualified team member while keeping accountability",
-    "rationale": "The RN can delegate the task but never the responsibility for the outcome.",
-    "topic": "Mixed Review"
+    "word": "VASOPRESSOR",
+    "clue": "Drug class that raises blood pressure by constricting blood vessels, often given through a central line",
+    "rationale": "Extravasation of a vasopressor like norepinephrine can cause severe tissue necrosis.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "ORTHOPNEA",
-    "clue": "Shortness of breath that worsens when lying flat",
-    "rationale": "Ask how many pillows the patient sleeps on \u2014 more pillows often means worsening heart failure.",
-    "topic": "Mixed Review"
+    "word": "ANTIHISTAMINE",
+    "clue": "Drug class that blocks histamine receptors to relieve allergy symptoms; first-generation types cause drowsiness",
+    "rationale": "Caution older adults about sedation and fall risk with first-generation antihistamines like diphenhydramine.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "WARFARIN",
-    "clue": "Oral anticoagulant that requires regular INR monitoring",
-    "rationale": "Its antidote is vitamin K, and it interacts with vitamin K-rich foods like leafy greens.",
-    "topic": "Mixed Review"
+    "word": "ANTICOAGULANT",
+    "clue": "Drug class that slows clot formation; requires monitoring for bleeding and specific lab values",
+    "rationale": "Warfarin needs INR monitoring, while newer agents like apixaban generally do not.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "HEPARIN",
-    "clue": "Anticoagulant monitored with aPTT, given IV or subcutaneously",
-    "rationale": "Protamine sulfate is the antidote if bleeding becomes a problem.",
-    "topic": "Mixed Review"
+    "word": "BRONCHODILATOR",
+    "clue": "Drug class that relaxes airway smooth muscle to ease breathing, such as albuterol",
+    "rationale": "A rescue bronchodilator works fast on bronchospasm, unlike a long-acting maintenance inhaler.",
+    "topic": "Pharmacology"
   },
   {
-    "word": "NALOXONE",
-    "clue": "Opioid antagonist given to reverse an overdose",
-    "rationale": "It wears off faster than many opioids, so watch for the patient to re-sedate and need another dose.",
-    "topic": "Mixed Review"
+    "word": "IDIOSYNCRATIC",
+    "clue": "Describes an unpredictable, abnormal drug reaction unrelated to its usual pharmacologic action",
+    "rationale": "An idiosyncratic reaction can't be predicted by dose, unlike a typical dose-related side effect.",
+    "topic": "Pharmacology"
+  },
+  {
+    "word": "PHARMACOKINETICS",
+    "clue": "The study of how the body absorbs, distributes, metabolizes, and excretes a drug",
+    "rationale": "Remember the acronym ADME to recall its four core processes.",
+    "topic": "Pharmacology"
   }
 ]
