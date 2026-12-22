@@ -1,176 +1,170 @@
 [
   {
-    "word": "STATIN",
-    "clue": "Drug class ending in \"-statin\" that lowers LDL cholesterol by blocking an enzyme in the liver",
-    "rationale": "Report unexplained muscle pain promptly \u2014 it can signal rhabdomyolysis, a rare but serious statin complication.",
-    "topic": "Pharmacology"
+    "word": "AIRWAY",
+    "clue": "First priority in the ABCs of emergency assessment",
+    "rationale": "In ABC triage (Airway, Breathing, Circulation), a compromised airway always outranks every other problem.",
+    "topic": "Prioritization"
   },
   {
-    "word": "OPIOID",
-    "clue": "Analgesic class, like morphine, that requires checking respiratory rate before each dose",
-    "rationale": "Always assess respirations first \u2014 hold the dose and notify the provider if the rate drops below 12/min.",
-    "topic": "Pharmacology"
+    "word": "BREATHING",
+    "clue": "Second letter of the ABC priority framework: oxygenation and ventilation",
+    "rationale": "Even with a clear airway, inadequate ventilation must be fixed before moving on to circulation.",
+    "topic": "Prioritization"
   },
   {
-    "word": "BOLUS",
-    "clue": "A concentrated dose of medication or fluid given rapidly all at once, rather than slowly over time",
-    "rationale": "Unlike a continuous infusion, a bolus is pushed quickly \u2014 know the safe rate to avoid toxicity.",
-    "topic": "Pharmacology"
+    "word": "CIRCULATION",
+    "clue": "Third priority in ABC assessment, covering pulse, perfusion, and bleeding",
+    "rationale": "A patient with a clear airway and normal breathing can still be top priority if actively hemorrhaging.",
+    "topic": "Prioritization"
   },
   {
-    "word": "TITRATE",
-    "clue": "To gradually adjust a drug dose up or down based on the patient's response",
-    "rationale": "Vasoactive drips like dopamine are titrated to a target blood pressure, not infused at a fixed rate.",
-    "topic": "Pharmacology"
+    "word": "DISABILITY",
+    "clue": "The \"D\" in the trauma ABCDE survey, assessing neurological status",
+    "rationale": "A quick Glasgow Coma Scale check here catches a deteriorating brain injury early.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTACID",
-    "clue": "Medication that neutralizes stomach acid; separate from other oral drugs by 1-2 hours",
-    "rationale": "These can bind and reduce absorption of many other drugs, so timing apart from other meds matters.",
-    "topic": "Pharmacology"
+    "word": "EXPOSURE",
+    "clue": "Final step of the primary trauma survey: fully undressing the patient to inspect for hidden injury",
+    "rationale": "Balance this step with rewarming the patient afterward, since exposure raises hypothermia risk.",
+    "topic": "Prioritization"
   },
   {
-    "word": "AGONIST",
-    "clue": "A drug that binds a receptor and activates it, producing the same effect as the body's own chemical",
-    "rationale": "Contrast with an antagonist, which occupies the receptor but blocks the effect instead.",
-    "topic": "Pharmacology"
+    "word": "EMERGENT",
+    "clue": "Triage category for a condition that is immediately life-threatening",
+    "rationale": "This patient is seen before every other category, even one who arrived earlier.",
+    "topic": "Prioritization"
   },
   {
-    "word": "SEDATIVE",
-    "clue": "Drug class that depresses CNS activity to calm a patient; use cautiously with opioids",
-    "rationale": "Combining sedatives with opioids compounds respiratory depression risk.",
-    "topic": "Pharmacology"
+    "word": "URGENT",
+    "clue": "Triage category: serious, but not an immediate threat to life or limb",
+    "rationale": "These patients need care soon, just not before an emergent one.",
+    "topic": "Prioritization"
   },
   {
-    "word": "TOXICITY",
-    "clue": "The point at which a drug's level in the body causes harmful effects rather than therapeutic ones",
-    "rationale": "Narrow therapeutic index drugs like digoxin need level monitoring to catch toxicity early.",
-    "topic": "Pharmacology"
+    "word": "UNSTABLE",
+    "clue": "Status of a patient whose vital signs are trending the wrong way",
+    "rationale": "Always prioritize the unstable patient over the stable one, regardless of who complained first.",
+    "topic": "Prioritization"
   },
   {
-    "word": "OVERDOSE",
-    "clue": "Taking more of a substance than the body can safely metabolize, intentionally or by error",
-    "rationale": "Know the antidotes for common overdoses \u2014 acetaminophen's is N-acetylcysteine.",
-    "topic": "Pharmacology"
+    "word": "STABLE",
+    "clue": "Status of a patient who can safely be seen after more critical ones",
+    "rationale": "A stable patient is reassessed on schedule but never jumps ahead of an unstable one.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTIDOTE",
-    "clue": "A substance given to counteract the toxic effects of another drug",
-    "rationale": "Memorize the big three: naloxone for opioids, flumazenil for benzodiazepines, protamine for heparin.",
-    "topic": "Pharmacology"
+    "word": "ACUITY",
+    "clue": "Term for how severe or unstable a patient's condition is, used to rank assignments",
+    "rationale": "Nurse-to-patient ratios are often set by this, not just by headcount.",
+    "topic": "Prioritization"
   },
   {
-    "word": "EFFICACY",
-    "clue": "The maximum therapeutic effect a drug can produce, regardless of dose",
-    "rationale": "A drug can be very potent yet have low efficacy \u2014 potency and efficacy are not the same thing.",
-    "topic": "Pharmacology"
+    "word": "ESCALATE",
+    "clue": "Action of notifying the provider when a patient's status worsens",
+    "rationale": "Delaying this for a worsening finding is a classic NCLEX wrong-answer trap.",
+    "topic": "Prioritization"
   },
   {
-    "word": "INSULIN",
-    "clue": "Hormone-based drug that lowers blood glucose by helping cells take up sugar",
-    "rationale": "Rotate injection sites and watch for hypoglycemia symptoms after rapid-acting doses.",
-    "topic": "Pharmacology"
+    "word": "REASSESS",
+    "clue": "What a nurse must always do right after giving a PRN medication or intervention",
+    "rationale": "Give the pain medication, then come back and do this to confirm it actually worked.",
+    "topic": "Prioritization"
   },
   {
-    "word": "STEROID",
-    "clue": "Anti-inflammatory drug class, like prednisone, that must be tapered rather than stopped abruptly",
-    "rationale": "Abrupt discontinuation risks adrenal crisis because the drug suppresses the body's own cortisol production.",
-    "topic": "Pharmacology"
+    "word": "SBAR",
+    "clue": "Mnemonic for a structured handoff: Situation, Background, Assessment, Recommendation",
+    "rationale": "Using this format reduces miscommunication during shift report or provider calls.",
+    "topic": "Prioritization"
   },
   {
-    "word": "NARCOTIC",
-    "clue": "Older term for an opioid analgesic; a controlled substance with strict documentation rules",
-    "rationale": "Wasting a narcotic always requires a witness and double documentation per facility policy.",
-    "topic": "Pharmacology"
+    "word": "HANDOFF",
+    "clue": "Transfer of patient care information between nurses or shifts",
+    "rationale": "Most communication-related sentinel events happen at this moment, which is why structured tools exist.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ONSET",
-    "clue": "The time it takes a drug to begin producing a measurable effect after administration",
-    "rationale": "A rapid-onset drug like IV naloxone can reverse an overdose within minutes.",
-    "topic": "Pharmacology"
+    "word": "SUBJECTIVE",
+    "clue": "Type of data that comes from what the patient reports, like pain level",
+    "rationale": "Pain is always this kind of data, since only the patient can feel it.",
+    "topic": "Prioritization"
   },
   {
-    "word": "TROUGH",
-    "clue": "The lowest blood level of a drug, drawn right before the next dose to check for accumulation",
-    "rationale": "For vancomycin, a trough level that's too high signals risk of nephrotoxicity.",
-    "topic": "Pharmacology"
+    "word": "OBJECTIVE",
+    "clue": "Type of data that is measurable, like vital signs or lab values",
+    "rationale": "A nurse can verify this kind of finding directly, without relying on the patient's report.",
+    "topic": "Prioritization"
   },
   {
-    "word": "CLEARANCE",
-    "clue": "The rate at which the body removes a drug, largely via the kidneys or liver",
-    "rationale": "Reduced renal clearance in older adults is why many drug doses start lower and go slower.",
-    "topic": "Pharmacology"
+    "word": "ASSESSMENT",
+    "clue": "First step of the nursing process, before diagnosis and planning",
+    "rationale": "Jumping straight to an intervention without doing this first is a common NCLEX distractor.",
+    "topic": "Prioritization"
   },
   {
-    "word": "EXCRETION",
-    "clue": "The final pharmacokinetic phase, in which a drug and its metabolites leave the body",
-    "rationale": "Most drugs exit through the kidneys, so renal function directly affects dosing safety.",
-    "topic": "Pharmacology"
+    "word": "INTERVENTION",
+    "clue": "Nursing action taken to address an identified problem",
+    "rationale": "When several are needed, pick the one addressing the most life-threatening issue first.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ABSORPTION",
-    "clue": "The pharmacokinetic phase describing how a drug moves from its site of administration into the bloodstream",
-    "rationale": "Taking a drug with food can slow absorption, delaying but not necessarily reducing its effect.",
-    "topic": "Pharmacology"
+    "word": "SUPERVISION",
+    "clue": "Ongoing oversight an RN must provide after delegating a task",
+    "rationale": "Delegating a task does not end the RN's responsibility to monitor how it goes.",
+    "topic": "Prioritization"
   },
   {
-    "word": "METABOLISM",
-    "clue": "The process, mostly in the liver, that chemically transforms a drug before it's eliminated",
-    "rationale": "Grapefruit juice inhibits a key liver enzyme, raising blood levels of many metabolized drugs.",
-    "topic": "Pharmacology"
+    "word": "UNLICENSED",
+    "clue": "Describes assistive personnel (UAP) who cannot perform assessments",
+    "rationale": "Only stable, predictable, noninvasive tasks like vitals or ADLs can go to this role.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTIEMETIC",
-    "clue": "Drug class given to prevent or treat nausea and vomiting, such as ondansetron",
-    "rationale": "Ondansetron can prolong the QT interval, so an ECG check matters for at-risk patients.",
-    "topic": "Pharmacology"
+    "word": "ACCOUNTABLE",
+    "clue": "What the RN always remains for a delegated task, even after handing it off",
+    "rationale": "You can delegate the task, but never the responsibility for its outcome.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTIPYRETIC",
-    "clue": "Drug class, such as acetaminophen, given specifically to reduce fever",
-    "rationale": "Exceeding the daily acetaminophen limit risks hepatotoxicity, even from combined OTC products.",
-    "topic": "Pharmacology"
+    "word": "DETERIORATING",
+    "clue": "Describes a patient whose condition is actively worsening",
+    "rationale": "This patient is always seen before one who is simply uncomfortable but stable.",
+    "topic": "Prioritization"
   },
   {
-    "word": "TERATOGENIC",
-    "clue": "Describes a drug capable of causing birth defects if taken during pregnancy",
-    "rationale": "Always verify pregnancy status before giving a known teratogenic drug like isotretinoin.",
-    "topic": "Pharmacology"
+    "word": "HEMODYNAMIC",
+    "clue": "Relating to blood flow, pressure, and circulatory stability",
+    "rationale": "Instability here, like a falling blood pressure with a climbing heart rate, demands immediate priority.",
+    "topic": "Prioritization"
   },
   {
-    "word": "VASOPRESSOR",
-    "clue": "Drug class that raises blood pressure by constricting blood vessels, often given through a central line",
-    "rationale": "Extravasation of a vasopressor like norepinephrine can cause severe tissue necrosis.",
-    "topic": "Pharmacology"
+    "word": "CLUSTERING",
+    "clue": "Grouping nursing care tasks together to limit how often a patient is disturbed",
+    "rationale": "Doing vitals, meds, and assessment together protects rest, especially overnight.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTIHISTAMINE",
-    "clue": "Drug class that blocks histamine receptors to relieve allergy symptoms; first-generation types cause drowsiness",
-    "rationale": "Caution older adults about sedation and fall risk with first-generation antihistamines like diphenhydramine.",
-    "topic": "Pharmacology"
+    "word": "BASELINE",
+    "clue": "The initial set of findings used for comparison on reassessment",
+    "rationale": "Without this, a nurse can't tell whether a patient is actually improving or declining.",
+    "topic": "Prioritization"
   },
   {
-    "word": "ANTICOAGULANT",
-    "clue": "Drug class that slows clot formation; requires monitoring for bleeding and specific lab values",
-    "rationale": "Warfarin needs INR monitoring, while newer agents like apixaban generally do not.",
-    "topic": "Pharmacology"
+    "word": "ADPIE",
+    "clue": "Mnemonic for the five steps of the nursing process",
+    "rationale": "Assessment, Diagnosis, Planning, Implementation, Evaluation \u2014 skip a step and the plan of care falls apart.",
+    "topic": "Prioritization"
   },
   {
-    "word": "BRONCHODILATOR",
-    "clue": "Drug class that relaxes airway smooth muscle to ease breathing, such as albuterol",
-    "rationale": "A rescue bronchodilator works fast on bronchospasm, unlike a long-acting maintenance inhaler.",
-    "topic": "Pharmacology"
+    "word": "MASLOW",
+    "clue": "Whose hierarchy of needs places physiologic survival above safety and love/belonging",
+    "rationale": "On NCLEX, a choking or bleeding patient's physiologic need always outranks a psychosocial one.",
+    "topic": "Prioritization"
   },
   {
-    "word": "IDIOSYNCRATIC",
-    "clue": "Describes an unpredictable, abnormal drug reaction unrelated to its usual pharmacologic action",
-    "rationale": "An idiosyncratic reaction can't be predicted by dose, unlike a typical dose-related side effect.",
-    "topic": "Pharmacology"
-  },
-  {
-    "word": "PHARMACOKINETICS",
-    "clue": "The study of how the body absorbs, distributes, metabolizes, and excretes a drug",
-    "rationale": "Remember the acronym ADME to recall its four core processes.",
-    "topic": "Pharmacology"
+    "word": "SCOPE",
+    "clue": "Short for \"scope of practice,\" which limits what a role may legally perform",
+    "rationale": "A task outside this for an LPN or UAP can never be delegated to them, no matter how busy the unit is.",
+    "topic": "Prioritization"
   }
 ]
