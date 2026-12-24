@@ -1,170 +1,170 @@
 [
   {
-    "word": "AIRWAY",
-    "clue": "First priority in the ABCs of emergency assessment",
-    "rationale": "In ABC triage (Airway, Breathing, Circulation), a compromised airway always outranks every other problem.",
-    "topic": "Prioritization"
+    "word": "STOMA",
+    "clue": "Surgically created opening from the bowel or urinary tract to the body surface, as in a colostomy or ileostomy.",
+    "rationale": "Pink, moist, and slightly raised is healthy; a dusky or pale stoma signals compromised blood flow and should be reported immediately.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "BREATHING",
-    "clue": "Second letter of the ABC priority framework: oxygenation and ventilation",
-    "rationale": "Even with a clear airway, inadequate ventilation must be fixed before moving on to circulation.",
-    "topic": "Prioritization"
+    "word": "ILEUS",
+    "clue": "Non-mechanical bowel obstruction from loss of peristalsis, often after abdominal surgery or with hypokalemia.",
+    "rationale": "Absent bowel sounds plus abdominal distension after surgery should prompt holding oral intake and notifying the provider before advancing the diet.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "CIRCULATION",
-    "clue": "Third priority in ABC assessment, covering pulse, perfusion, and bleeding",
-    "rationale": "A patient with a clear airway and normal breathing can still be top priority if actively hemorrhaging.",
-    "topic": "Prioritization"
+    "word": "MELENA",
+    "clue": "Black, tarry, foul-smelling stool that indicates upper GI bleeding.",
+    "rationale": "Blood digested as it travels the GI tract turns stool black, unlike the bright red bleeding seen with lower GI sources.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "DISABILITY",
-    "clue": "The \"D\" in the trauma ABCDE survey, assessing neurological status",
-    "rationale": "A quick Glasgow Coma Scale check here catches a deteriorating brain injury early.",
-    "topic": "Prioritization"
+    "word": "ANURIA",
+    "clue": "Urine output of less than 100 mL in 24 hours.",
+    "rationale": "Distinguish from oliguria (under 400-500 mL/24 hr); anuria is an emergency suggesting complete renal shutdown or obstruction.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "EXPOSURE",
-    "clue": "Final step of the primary trauma survey: fully undressing the patient to inspect for hidden injury",
-    "rationale": "Balance this step with rewarming the patient afterward, since exposure raises hypothermia risk.",
-    "topic": "Prioritization"
+    "word": "ASCITES",
+    "clue": "Abnormal accumulation of fluid in the peritoneal cavity, classically from cirrhosis.",
+    "rationale": "Measuring abdominal girth daily at the same level gives the most reliable trend for monitoring fluid shifts.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "EMERGENT",
-    "clue": "Triage category for a condition that is immediately life-threatening",
-    "rationale": "This patient is seen before every other category, even one who arrived earlier.",
-    "topic": "Prioritization"
+    "word": "DYSPNEA",
+    "clue": "Subjective sensation of difficult or labored breathing.",
+    "rationale": "Because it's subjective, the patient's own report of breathlessness matters even when oxygen saturation looks normal.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "URGENT",
-    "clue": "Triage category: serious, but not an immediate threat to life or limb",
-    "rationale": "These patients need care soon, just not before an emergent one.",
-    "topic": "Prioritization"
+    "word": "FISTULA",
+    "clue": "Abnormal tunnel-like connection between two organs or an organ and the skin.",
+    "rationale": "An arteriovenous fistula used for hemodialysis access should have a palpable thrill and audible bruit at every assessment.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "UNSTABLE",
-    "clue": "Status of a patient whose vital signs are trending the wrong way",
-    "rationale": "Always prioritize the unstable patient over the stable one, regardless of who complained first.",
-    "topic": "Prioritization"
+    "word": "EMPYEMA",
+    "clue": "Collection of pus within the pleural space.",
+    "rationale": "Usually managed with chest tube drainage and antibiotics, since pus walls off and resists resolving on its own.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "STABLE",
-    "clue": "Status of a patient who can safely be seen after more critical ones",
-    "rationale": "A stable patient is reassessed on schedule but never jumps ahead of an unstable one.",
-    "topic": "Prioritization"
+    "word": "JAUNDICE",
+    "clue": "Yellowing of the skin and sclera caused by elevated bilirubin.",
+    "rationale": "Check the sclera first in darker skin tones, where yellowing of the skin itself can be harder to see.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ACUITY",
-    "clue": "Term for how severe or unstable a patient's condition is, used to rank assignments",
-    "rationale": "Nurse-to-patient ratios are often set by this, not just by headcount.",
-    "topic": "Prioritization"
+    "word": "STENOSIS",
+    "clue": "Abnormal narrowing of a valve, vessel, or passage.",
+    "rationale": "Aortic stenosis produces a harsh systolic crescendo-decrescendo murmur best heard at the right upper sternal border.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ESCALATE",
-    "clue": "Action of notifying the provider when a patient's status worsens",
-    "rationale": "Delaying this for a worsening finding is a classic NCLEX wrong-answer trap.",
-    "topic": "Prioritization"
+    "word": "OLIGURIA",
+    "clue": "Urine output below about 400-500 mL in 24 hours, or less than 0.5 mL/kg/hr.",
+    "rationale": "A classic early sign of acute kidney injury or hypovolemia that should be trended hourly in acutely ill patients.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "REASSESS",
-    "clue": "What a nurse must always do right after giving a PRN medication or intervention",
-    "rationale": "Give the pain medication, then come back and do this to confirm it actually worked.",
-    "topic": "Prioritization"
+    "word": "ANEURYSM",
+    "clue": "Localized abnormal dilation or ballooning of a blood vessel wall.",
+    "rationale": "A pulsatile abdominal mass should never be palpated vigorously, since a tender, pulsating AAA can rupture.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "SBAR",
-    "clue": "Mnemonic for a structured handoff: Situation, Background, Assessment, Recommendation",
-    "rationale": "Using this format reduces miscommunication during shift report or provider calls.",
-    "topic": "Prioritization"
+    "word": "HEMATURIA",
+    "clue": "Presence of blood in the urine.",
+    "rationale": "Gross hematuria after a renal biopsy or lithotripsy is expected briefly, but persistent bright-red bleeding needs prompt reporting.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "HANDOFF",
-    "clue": "Transfer of patient care information between nurses or shifts",
-    "rationale": "Most communication-related sentinel events happen at this moment, which is why structured tools exist.",
-    "topic": "Prioritization"
+    "word": "TAMPONADE",
+    "clue": "Compression of the heart by fluid accumulating in the pericardial sac.",
+    "rationale": "Remember Beck's triad: hypotension, jugular venous distension, and muffled heart sounds, as the classic presentation.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "SUBJECTIVE",
-    "clue": "Type of data that comes from what the patient reports, like pain level",
-    "rationale": "Pain is always this kind of data, since only the patient can feel it.",
-    "topic": "Prioritization"
+    "word": "HYPOXEMIA",
+    "clue": "Low level of oxygen in the arterial blood.",
+    "rationale": "Confirmed by ABG with PaO2 below 80 mmHg, distinct from hypoxia, which refers to low oxygen at the tissue level.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "OBJECTIVE",
-    "clue": "Type of data that is measurable, like vital signs or lab values",
-    "rationale": "A nurse can verify this kind of finding directly, without relying on the patient's report.",
-    "topic": "Prioritization"
+    "word": "TACHYPNEA",
+    "clue": "Abnormally rapid respiratory rate.",
+    "rationale": "Often the earliest vital sign change in a deteriorating patient, appearing before shifts in heart rate or blood pressure.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ASSESSMENT",
-    "clue": "First step of the nursing process, before diagnosis and planning",
-    "rationale": "Jumping straight to an intervention without doing this first is a common NCLEX distractor.",
-    "topic": "Prioritization"
+    "word": "BRADYPNEA",
+    "clue": "Abnormally slow respiratory rate, typically under 12 breaths per minute in an adult.",
+    "rationale": "A common and dangerous sign of opioid overdose, which is why respiratory rate is checked before the next dose.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "INTERVENTION",
-    "clue": "Nursing action taken to address an identified problem",
-    "rationale": "When several are needed, pick the one addressing the most life-threatening issue first.",
-    "topic": "Prioritization"
+    "word": "CIRRHOSIS",
+    "clue": "Irreversible scarring of the liver that distorts its normal architecture.",
+    "rationale": "Watch for the downstream triad of ascites, varices, and encephalopathy as portal pressure rises.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "SUPERVISION",
-    "clue": "Ongoing oversight an RN must provide after delegating a task",
-    "rationale": "Delegating a task does not end the RN's responsibility to monitor how it goes.",
-    "topic": "Prioritization"
+    "word": "THROMBOSIS",
+    "clue": "Formation of a blood clot within a vessel.",
+    "rationale": "A deep vein thrombosis presents with unilateral leg swelling, warmth, and pain; never massage the area, since this can dislodge the clot.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "UNLICENSED",
-    "clue": "Describes assistive personnel (UAP) who cannot perform assessments",
-    "rationale": "Only stable, predictable, noninvasive tasks like vitals or ADLs can go to this role.",
-    "topic": "Prioritization"
+    "word": "HEMOPTYSIS",
+    "clue": "Coughing up blood or blood-streaked sputum from the respiratory tract.",
+    "rationale": "Distinguish from hematemesis (vomited blood), which is typically darker and mixed with gastric contents.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ACCOUNTABLE",
-    "clue": "What the RN always remains for a delegated task, even after handing it off",
-    "rationale": "You can delegate the task, but never the responsibility for its outcome.",
-    "topic": "Prioritization"
+    "word": "DEHISCENCE",
+    "clue": "Partial or complete separation of the layers of a surgical wound.",
+    "rationale": "A sudden 'popping' sensation with increased drainage means splint the incision, keep the patient calm and supine, and notify the surgeon right away.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "DETERIORATING",
-    "clue": "Describes a patient whose condition is actively worsening",
-    "rationale": "This patient is always seen before one who is simply uncomfortable but stable.",
-    "topic": "Prioritization"
+    "word": "NEUROPATHY",
+    "clue": "Nerve damage causing numbness, tingling, or pain, commonly from long-standing diabetes.",
+    "rationale": "Loss of protective sensation from peripheral neuropathy is why daily foot inspection is a cornerstone of diabetic teaching.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "HEMODYNAMIC",
-    "clue": "Relating to blood flow, pressure, and circulatory stability",
-    "rationale": "Instability here, like a falling blood pressure with a climbing heart rate, demands immediate priority.",
-    "topic": "Prioritization"
+    "word": "CLAUDICATION",
+    "clue": "Cramping leg pain brought on by walking and relieved by rest, a hallmark of peripheral arterial disease.",
+    "rationale": "Pain that resolves with rest points to arterial insufficiency, while pain relieved by elevation points toward venous disease instead.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "CLUSTERING",
-    "clue": "Grouping nursing care tasks together to limit how often a patient is disturbed",
-    "rationale": "Doing vitals, meds, and assessment together protects rest, especially overnight.",
-    "topic": "Prioritization"
+    "word": "KETOACIDOSIS",
+    "clue": "Life-threatening complication of diabetes marked by hyperglycemia, ketones, and metabolic acidosis.",
+    "rationale": "Fruity-smelling breath and Kussmaul respirations are classic bedside clues, and IV fluids come before insulin in treatment priority.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "BASELINE",
-    "clue": "The initial set of findings used for comparison on reassessment",
-    "rationale": "Without this, a nurse can't tell whether a patient is actually improving or declining.",
-    "topic": "Prioritization"
+    "word": "PNEUMOTHORAX",
+    "clue": "Collapse of the lung caused by air entering the pleural space.",
+    "rationale": "Tracheal deviation away from the affected side is a late, ominous sign of a tension pneumothorax that needs immediate needle decompression.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ADPIE",
-    "clue": "Mnemonic for the five steps of the nursing process",
-    "rationale": "Assessment, Diagnosis, Planning, Implementation, Evaluation \u2014 skip a step and the plan of care falls apart.",
-    "topic": "Prioritization"
+    "word": "RHABDOMYOLYSIS",
+    "clue": "Breakdown of skeletal muscle tissue that releases myoglobin into the bloodstream.",
+    "rationale": "Tea-colored or cola-colored urine is the classic warning sign, and aggressive IV hydration is the priority to protect the kidneys.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "MASLOW",
-    "clue": "Whose hierarchy of needs places physiologic survival above safety and love/belonging",
-    "rationale": "On NCLEX, a choking or bleeding patient's physiologic need always outranks a psychosocial one.",
-    "topic": "Prioritization"
+    "word": "EVISCERATION",
+    "clue": "Protrusion of internal organs through a separated surgical wound.",
+    "rationale": "Cover exposed organs with sterile saline-soaked gauze and notify the surgeon immediately; never try to push organs back in.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "SCOPE",
-    "clue": "Short for \"scope of practice,\" which limits what a role may legally perform",
-    "rationale": "A task outside this for an LPN or UAP can never be delegated to them, no matter how busy the unit is.",
-    "topic": "Prioritization"
+    "word": "PERITONITIS",
+    "clue": "Inflammation of the peritoneum, often causing a rigid, board-like abdomen.",
+    "rationale": "A sudden relief of pain after perforation can be deceptive; it may mean the pressure released, not that the problem resolved.",
+    "topic": "Med-Surg"
   }
 ]
