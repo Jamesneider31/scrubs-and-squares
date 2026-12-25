@@ -1,170 +1,30 @@
 [
-  {
-    "word": "STOMA",
-    "clue": "Surgically created opening from the bowel or urinary tract to the body surface, as in a colostomy or ileostomy.",
-    "rationale": "Pink, moist, and slightly raised is healthy; a dusky or pale stoma signals compromised blood flow and should be reported immediately.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ILEUS",
-    "clue": "Non-mechanical bowel obstruction from loss of peristalsis, often after abdominal surgery or with hypokalemia.",
-    "rationale": "Absent bowel sounds plus abdominal distension after surgery should prompt holding oral intake and notifying the provider before advancing the diet.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "MELENA",
-    "clue": "Black, tarry, foul-smelling stool that indicates upper GI bleeding.",
-    "rationale": "Blood digested as it travels the GI tract turns stool black, unlike the bright red bleeding seen with lower GI sources.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ANURIA",
-    "clue": "Urine output of less than 100 mL in 24 hours.",
-    "rationale": "Distinguish from oliguria (under 400-500 mL/24 hr); anuria is an emergency suggesting complete renal shutdown or obstruction.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ASCITES",
-    "clue": "Abnormal accumulation of fluid in the peritoneal cavity, classically from cirrhosis.",
-    "rationale": "Measuring abdominal girth daily at the same level gives the most reliable trend for monitoring fluid shifts.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "DYSPNEA",
-    "clue": "Subjective sensation of difficult or labored breathing.",
-    "rationale": "Because it's subjective, the patient's own report of breathlessness matters even when oxygen saturation looks normal.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "FISTULA",
-    "clue": "Abnormal tunnel-like connection between two organs or an organ and the skin.",
-    "rationale": "An arteriovenous fistula used for hemodialysis access should have a palpable thrill and audible bruit at every assessment.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EMPYEMA",
-    "clue": "Collection of pus within the pleural space.",
-    "rationale": "Usually managed with chest tube drainage and antibiotics, since pus walls off and resists resolving on its own.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "JAUNDICE",
-    "clue": "Yellowing of the skin and sclera caused by elevated bilirubin.",
-    "rationale": "Check the sclera first in darker skin tones, where yellowing of the skin itself can be harder to see.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "STENOSIS",
-    "clue": "Abnormal narrowing of a valve, vessel, or passage.",
-    "rationale": "Aortic stenosis produces a harsh systolic crescendo-decrescendo murmur best heard at the right upper sternal border.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "OLIGURIA",
-    "clue": "Urine output below about 400-500 mL in 24 hours, or less than 0.5 mL/kg/hr.",
-    "rationale": "A classic early sign of acute kidney injury or hypovolemia that should be trended hourly in acutely ill patients.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ANEURYSM",
-    "clue": "Localized abnormal dilation or ballooning of a blood vessel wall.",
-    "rationale": "A pulsatile abdominal mass should never be palpated vigorously, since a tender, pulsating AAA can rupture.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HEMATURIA",
-    "clue": "Presence of blood in the urine.",
-    "rationale": "Gross hematuria after a renal biopsy or lithotripsy is expected briefly, but persistent bright-red bleeding needs prompt reporting.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "TAMPONADE",
-    "clue": "Compression of the heart by fluid accumulating in the pericardial sac.",
-    "rationale": "Remember Beck's triad: hypotension, jugular venous distension, and muffled heart sounds, as the classic presentation.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HYPOXEMIA",
-    "clue": "Low level of oxygen in the arterial blood.",
-    "rationale": "Confirmed by ABG with PaO2 below 80 mmHg, distinct from hypoxia, which refers to low oxygen at the tissue level.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "TACHYPNEA",
-    "clue": "Abnormally rapid respiratory rate.",
-    "rationale": "Often the earliest vital sign change in a deteriorating patient, appearing before shifts in heart rate or blood pressure.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "BRADYPNEA",
-    "clue": "Abnormally slow respiratory rate, typically under 12 breaths per minute in an adult.",
-    "rationale": "A common and dangerous sign of opioid overdose, which is why respiratory rate is checked before the next dose.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "CIRRHOSIS",
-    "clue": "Irreversible scarring of the liver that distorts its normal architecture.",
-    "rationale": "Watch for the downstream triad of ascites, varices, and encephalopathy as portal pressure rises.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "THROMBOSIS",
-    "clue": "Formation of a blood clot within a vessel.",
-    "rationale": "A deep vein thrombosis presents with unilateral leg swelling, warmth, and pain; never massage the area, since this can dislodge the clot.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HEMOPTYSIS",
-    "clue": "Coughing up blood or blood-streaked sputum from the respiratory tract.",
-    "rationale": "Distinguish from hematemesis (vomited blood), which is typically darker and mixed with gastric contents.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "DEHISCENCE",
-    "clue": "Partial or complete separation of the layers of a surgical wound.",
-    "rationale": "A sudden 'popping' sensation with increased drainage means splint the incision, keep the patient calm and supine, and notify the surgeon right away.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "NEUROPATHY",
-    "clue": "Nerve damage causing numbness, tingling, or pain, commonly from long-standing diabetes.",
-    "rationale": "Loss of protective sensation from peripheral neuropathy is why daily foot inspection is a cornerstone of diabetic teaching.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "CLAUDICATION",
-    "clue": "Cramping leg pain brought on by walking and relieved by rest, a hallmark of peripheral arterial disease.",
-    "rationale": "Pain that resolves with rest points to arterial insufficiency, while pain relieved by elevation points toward venous disease instead.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "KETOACIDOSIS",
-    "clue": "Life-threatening complication of diabetes marked by hyperglycemia, ketones, and metabolic acidosis.",
-    "rationale": "Fruity-smelling breath and Kussmaul respirations are classic bedside clues, and IV fluids come before insulin in treatment priority.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "PNEUMOTHORAX",
-    "clue": "Collapse of the lung caused by air entering the pleural space.",
-    "rationale": "Tracheal deviation away from the affected side is a late, ominous sign of a tension pneumothorax that needs immediate needle decompression.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "RHABDOMYOLYSIS",
-    "clue": "Breakdown of skeletal muscle tissue that releases myoglobin into the bloodstream.",
-    "rationale": "Tea-colored or cola-colored urine is the classic warning sign, and aggressive IV hydration is the priority to protect the kidneys.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EVISCERATION",
-    "clue": "Protrusion of internal organs through a separated surgical wound.",
-    "rationale": "Cover exposed organs with sterile saline-soaked gauze and notify the surgeon immediately; never try to push organs back in.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "PERITONITIS",
-    "clue": "Inflammation of the peritoneum, often causing a rigid, board-like abdomen.",
-    "rationale": "A sudden relief of pain after perforation can be deceptive; it may mean the pressure released, not that the problem resolved.",
-    "topic": "Med-Surg"
-  }
+  {"word": "SUPINE", "clue": "Patient position lying flat on the back", "rationale": "The default assessment position unless contraindicated, such as in respiratory distress.", "topic": "Fundamentals"},
+  {"word": "PRONE", "clue": "Patient position lying face-down", "rationale": "Improves oxygenation in ARDS by redistributing lung perfusion; avoided late in pregnancy or with abdominal injury.", "topic": "Fundamentals"},
+  {"word": "FOWLERS", "clue": "Semi-sitting position with the head of bed raised 45 to 60 degrees", "rationale": "Eases breathing and lowers aspiration risk during meals and tube feedings.", "topic": "Fundamentals"},
+  {"word": "TRENDELENBURG", "clue": "Position with the head lower than the feet", "rationale": "Once used for hypotension, now largely avoided because it raises intracranial and intraocular pressure.", "topic": "Fundamentals"},
+  {"word": "LOGROLL", "clue": "Technique for turning a patient as a single unit", "rationale": "Protects spinal alignment after spine surgery or a suspected spinal cord injury.", "topic": "Fundamentals"},
+  {"word": "CONTRACTURE", "clue": "Permanent shortening of a muscle or joint from lack of movement", "rationale": "Prevented with range-of-motion exercises and proper positioning in immobile patients.", "topic": "Fundamentals"},
+  {"word": "FOOTDROP", "clue": "Plantar flexion deformity caused by prolonged immobility", "rationale": "Prevented with footboards, high-top sneakers, or an ankle-foot orthosis.", "topic": "Fundamentals"},
+  {"word": "ATELECTASIS", "clue": "Collapse of alveoli, often from shallow breathing after surgery", "rationale": "Incentive spirometry and early ambulation are the classic preventive interventions.", "topic": "Fundamentals"},
+  {"word": "TURGOR", "clue": "Skin's elasticity, assessed by pinching over the sternum or forearm", "rationale": "Tenting that is slow to spring back suggests dehydration.", "topic": "Fundamentals"},
+  {"word": "DIAPHORESIS", "clue": "Profuse sweating", "rationale": "A key sign of hypoglycemia, pain, or an acute cardiac event such as MI.", "topic": "Fundamentals"},
+  {"word": "AFEBRILE", "clue": "Without fever", "rationale": "A normal temperature finding charted once an infection resolves or an antipyretic has worked.", "topic": "Fundamentals"},
+  {"word": "ERYTHEMA", "clue": "Redness of the skin", "rationale": "An early sign of inflammation, infection, or a Stage 1 pressure injury when it is non-blanchable.", "topic": "Fundamentals"},
+  {"word": "INDURATION", "clue": "Abnormal hardening of tissue", "rationale": "Measured in millimeters when reading a PPD tuberculosis skin test.", "topic": "Fundamentals"},
+  {"word": "NECROSIS", "clue": "Death of tissue", "rationale": "Black necrotic wound tissue must be debrided before healing can occur.", "topic": "Fundamentals"},
+  {"word": "DEBRIDEMENT", "clue": "Removal of dead or damaged tissue from a wound", "rationale": "Necessary before a wound bed can granulate and heal.", "topic": "Fundamentals"},
+  {"word": "GRANULATION", "clue": "Pink, beefy new connective tissue filling a healing wound", "rationale": "A healthy sign of proliferative-phase healing that a novice can mistake for infection.", "topic": "Fundamentals"},
+  {"word": "MACERATION", "clue": "Softening and breakdown of skin from prolonged moisture exposure", "rationale": "Seen around wounds with heavy drainage or incontinence; moisture barriers help prevent it.", "topic": "Fundamentals"},
+  {"word": "SHEARING", "clue": "Force created when skin stays still while underlying tissue slides", "rationale": "A major cause of pressure injuries when a patient slides down in bed.", "topic": "Fundamentals"},
+  {"word": "BLANCHABLE", "clue": "Redness that turns white when pressed, then returns", "rationale": "Distinguishes normal reactive hyperemia from a non-blanchable Stage 1 pressure injury.", "topic": "Fundamentals"},
+  {"word": "AUSCULTATION", "clue": "Assessment technique of listening with a stethoscope", "rationale": "Done before palpation in an abdominal exam, since touching the abdomen can alter bowel sounds.", "topic": "Fundamentals"},
+  {"word": "PALPATION", "clue": "Assessment technique of examining by touch", "rationale": "Performed last in an abdominal assessment, after auscultation, so bowel motility isn't disturbed first.", "topic": "Fundamentals"},
+  {"word": "PERCUSSION", "clue": "Assessment technique of tapping body surfaces to assess underlying structures", "rationale": "A dull sound over the lungs suggests fluid or consolidation rather than normal resonance.", "topic": "Fundamentals"},
+  {"word": "BENEFICENCE", "clue": "Ethical principle of acting in the patient's best interest", "rationale": "Balanced against autonomy when a competent patient refuses a beneficial treatment.", "topic": "Fundamentals"},
+  {"word": "AUTONOMY", "clue": "Ethical principle of a patient's right to self-determination", "rationale": "The basis for informed consent and the right to refuse treatment.", "topic": "Fundamentals"},
+  {"word": "VERACITY", "clue": "Ethical principle of truth-telling", "rationale": "Obligates the nurse to give honest answers even when the news is difficult.", "topic": "Fundamentals"},
+  {"word": "NEGLIGENCE", "clue": "Failure to act as a reasonably prudent nurse would in similar circumstances", "rationale": "Becomes malpractice when it causes patient harm within a professional relationship.", "topic": "Fundamentals"},
+  {"word": "RESTRAINT", "clue": "Device or method that restricts a patient's movement", "rationale": "Requires a time-limited order, trying the least restrictive option first, and frequent documented checks.", "topic": "Fundamentals"},
+  {"word": "AMBULATION", "clue": "Walking, often encouraged soon after surgery", "rationale": "Reduces the risk of DVT, atelectasis, and constipation during recovery.", "topic": "Fundamentals"}
 ]
