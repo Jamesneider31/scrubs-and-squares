@@ -1,30 +1,170 @@
 [
-  {"word": "SUPINE", "clue": "Patient position lying flat on the back", "rationale": "The default assessment position unless contraindicated, such as in respiratory distress.", "topic": "Fundamentals"},
-  {"word": "PRONE", "clue": "Patient position lying face-down", "rationale": "Improves oxygenation in ARDS by redistributing lung perfusion; avoided late in pregnancy or with abdominal injury.", "topic": "Fundamentals"},
-  {"word": "FOWLERS", "clue": "Semi-sitting position with the head of bed raised 45 to 60 degrees", "rationale": "Eases breathing and lowers aspiration risk during meals and tube feedings.", "topic": "Fundamentals"},
-  {"word": "TRENDELENBURG", "clue": "Position with the head lower than the feet", "rationale": "Once used for hypotension, now largely avoided because it raises intracranial and intraocular pressure.", "topic": "Fundamentals"},
-  {"word": "LOGROLL", "clue": "Technique for turning a patient as a single unit", "rationale": "Protects spinal alignment after spine surgery or a suspected spinal cord injury.", "topic": "Fundamentals"},
-  {"word": "CONTRACTURE", "clue": "Permanent shortening of a muscle or joint from lack of movement", "rationale": "Prevented with range-of-motion exercises and proper positioning in immobile patients.", "topic": "Fundamentals"},
-  {"word": "FOOTDROP", "clue": "Plantar flexion deformity caused by prolonged immobility", "rationale": "Prevented with footboards, high-top sneakers, or an ankle-foot orthosis.", "topic": "Fundamentals"},
-  {"word": "ATELECTASIS", "clue": "Collapse of alveoli, often from shallow breathing after surgery", "rationale": "Incentive spirometry and early ambulation are the classic preventive interventions.", "topic": "Fundamentals"},
-  {"word": "TURGOR", "clue": "Skin's elasticity, assessed by pinching over the sternum or forearm", "rationale": "Tenting that is slow to spring back suggests dehydration.", "topic": "Fundamentals"},
-  {"word": "DIAPHORESIS", "clue": "Profuse sweating", "rationale": "A key sign of hypoglycemia, pain, or an acute cardiac event such as MI.", "topic": "Fundamentals"},
-  {"word": "AFEBRILE", "clue": "Without fever", "rationale": "A normal temperature finding charted once an infection resolves or an antipyretic has worked.", "topic": "Fundamentals"},
-  {"word": "ERYTHEMA", "clue": "Redness of the skin", "rationale": "An early sign of inflammation, infection, or a Stage 1 pressure injury when it is non-blanchable.", "topic": "Fundamentals"},
-  {"word": "INDURATION", "clue": "Abnormal hardening of tissue", "rationale": "Measured in millimeters when reading a PPD tuberculosis skin test.", "topic": "Fundamentals"},
-  {"word": "NECROSIS", "clue": "Death of tissue", "rationale": "Black necrotic wound tissue must be debrided before healing can occur.", "topic": "Fundamentals"},
-  {"word": "DEBRIDEMENT", "clue": "Removal of dead or damaged tissue from a wound", "rationale": "Necessary before a wound bed can granulate and heal.", "topic": "Fundamentals"},
-  {"word": "GRANULATION", "clue": "Pink, beefy new connective tissue filling a healing wound", "rationale": "A healthy sign of proliferative-phase healing that a novice can mistake for infection.", "topic": "Fundamentals"},
-  {"word": "MACERATION", "clue": "Softening and breakdown of skin from prolonged moisture exposure", "rationale": "Seen around wounds with heavy drainage or incontinence; moisture barriers help prevent it.", "topic": "Fundamentals"},
-  {"word": "SHEARING", "clue": "Force created when skin stays still while underlying tissue slides", "rationale": "A major cause of pressure injuries when a patient slides down in bed.", "topic": "Fundamentals"},
-  {"word": "BLANCHABLE", "clue": "Redness that turns white when pressed, then returns", "rationale": "Distinguishes normal reactive hyperemia from a non-blanchable Stage 1 pressure injury.", "topic": "Fundamentals"},
-  {"word": "AUSCULTATION", "clue": "Assessment technique of listening with a stethoscope", "rationale": "Done before palpation in an abdominal exam, since touching the abdomen can alter bowel sounds.", "topic": "Fundamentals"},
-  {"word": "PALPATION", "clue": "Assessment technique of examining by touch", "rationale": "Performed last in an abdominal assessment, after auscultation, so bowel motility isn't disturbed first.", "topic": "Fundamentals"},
-  {"word": "PERCUSSION", "clue": "Assessment technique of tapping body surfaces to assess underlying structures", "rationale": "A dull sound over the lungs suggests fluid or consolidation rather than normal resonance.", "topic": "Fundamentals"},
-  {"word": "BENEFICENCE", "clue": "Ethical principle of acting in the patient's best interest", "rationale": "Balanced against autonomy when a competent patient refuses a beneficial treatment.", "topic": "Fundamentals"},
-  {"word": "AUTONOMY", "clue": "Ethical principle of a patient's right to self-determination", "rationale": "The basis for informed consent and the right to refuse treatment.", "topic": "Fundamentals"},
-  {"word": "VERACITY", "clue": "Ethical principle of truth-telling", "rationale": "Obligates the nurse to give honest answers even when the news is difficult.", "topic": "Fundamentals"},
-  {"word": "NEGLIGENCE", "clue": "Failure to act as a reasonably prudent nurse would in similar circumstances", "rationale": "Becomes malpractice when it causes patient harm within a professional relationship.", "topic": "Fundamentals"},
-  {"word": "RESTRAINT", "clue": "Device or method that restricts a patient's movement", "rationale": "Requires a time-limited order, trying the least restrictive option first, and frequent documented checks.", "topic": "Fundamentals"},
-  {"word": "AMBULATION", "clue": "Walking, often encouraged soon after surgery", "rationale": "Reduces the risk of DVT, atelectasis, and constipation during recovery.", "topic": "Fundamentals"}
+  {
+    "word": "SEIZURE",
+    "clue": "Sudden abnormal electrical activity in the brain; the febrile type is common in toddlers",
+    "rationale": "Simple febrile seizures are generally self-limited and usually do not require long-term anticonvulsants.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "APGAR",
+    "clue": "Scoring system (0-10) that assesses a newborn at 1 and 5 minutes of life",
+    "rationale": "Mnemonic: Appearance, Pulse, Grimace, Activity, Respiration.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "MECONIUM",
+    "clue": "A newborn's first, tarry black-green stool",
+    "rationale": "Passage within 24-48 hours confirms bowel patency; delay can signal Hirschsprung disease or meconium ileus.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "JAUNDICE",
+    "clue": "Yellowing of skin and sclera from elevated bilirubin, common in newborns",
+    "rationale": "Physiologic jaundice appears after 24 hours of life; jaundice within the first 24 hours is pathologic and needs urgent workup.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ECZEMA",
+    "clue": "Chronic, itchy inflamed skin condition (atopic dermatitis) common in infants",
+    "rationale": "Part of the 'atopic triad' with asthma and allergic rhinitis; keep skin moisturized and nails trimmed to prevent scratch infections.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "NYSTAGMUS",
+    "clue": "Involuntary, rhythmic eye movement sometimes seen with vision or neuro disorders",
+    "rationale": "Can be an early sign of visual impairment or a cerebellar/vestibular problem in infants.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ENCOPRESIS",
+    "clue": "Involuntary fecal soiling past toilet-training age, often from chronic constipation",
+    "rationale": "Usually managed with bowel retraining, dietary fiber, and addressing stool-withholding behavior.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "HERNIA",
+    "clue": "Protrusion of bowel through a weak spot in the abdominal wall; the inguinal type is common in infant boys",
+    "rationale": "An incarcerated hernia that will not reduce is a surgical emergency.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ATRESIA",
+    "clue": "Congenital absence or closure of a normal body passage, such as esophageal or biliary",
+    "rationale": "Esophageal atresia classically presents with excessive drooling and choking on the first feeding.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "DEHYDRATION",
+    "clue": "Fluid deficit assessed in children by skin turgor, mucous membranes, and a sunken fontanel",
+    "rationale": "Infants dehydrate faster than adults because a greater share of their body weight is water.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "OSTEOMYELITIS",
+    "clue": "Bone infection that in children often follows bacteremia, causing point tenderness and fever",
+    "rationale": "Staphylococcus aureus is the most common cause; treatment is prolonged IV antibiotics.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "MENINGITIS",
+    "clue": "Inflammation of the meninges; infants may show a bulging fontanel instead of classic neck stiffness",
+    "rationale": "Bacterial cases need droplet precautions and prompt antibiotics — a true pediatric emergency.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "EPISTAXIS",
+    "clue": "Nosebleed; common and usually benign in school-age children",
+    "rationale": "Teach caregivers to apply firm pressure to the soft part of the nose while leaning the child forward.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "IMPETIGO",
+    "clue": "Contagious bacterial skin infection with honey-colored crusted lesions",
+    "rationale": "Highly contagious by direct contact — exclude the child from school or daycare until 24 hours of antibiotics.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "SCABIES",
+    "clue": "Intensely itchy skin infestation caused by a burrowing mite",
+    "rationale": "Spreads through close contact; treat the whole household and wash linens in hot water.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "NEUROBLASTOMA",
+    "clue": "Solid tumor of sympathetic nervous tissue, often arising in the adrenal gland, usually before age 5",
+    "rationale": "May present as a firm, nontender abdominal mass that crosses the midline.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "WILMS",
+    "clue": "___ tumor: a kidney cancer of early childhood presenting as a painless abdominal mass",
+    "rationale": "Never palpate the abdomen repeatedly — it risks rupturing the encapsulated tumor and seeding cancer cells.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "CLUBFOOT",
+    "clue": "Congenital foot deformity (talipes equinovarus) turned inward and downward",
+    "rationale": "Treated early with serial casting (Ponseti method) to avoid surgery.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "HYPOSPADIAS",
+    "clue": "Congenital defect where the urethral opening is on the underside of the penis",
+    "rationale": "Circumcision is delayed because the foreskin may be needed for the surgical repair.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "CRYPTORCHIDISM",
+    "clue": "Failure of one or both testes to descend into the scrotum",
+    "rationale": "Usually corrected by orchiopexy before age 2 to preserve fertility and reduce cancer risk.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "TRISOMY",
+    "clue": "Having three copies of a chromosome instead of two, as in Down syndrome (___ 21)",
+    "rationale": "Trisomy 21 is linked with congenital heart defects, so a cardiac workup is routine at birth.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "MARASMUS",
+    "clue": "Severe protein-calorie malnutrition causing a wasted, 'wizened' appearance without edema",
+    "rationale": "Unlike kwashiorkor, marasmus lacks edema because overall caloric intake, not just protein, is deficient.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "TACHYPNEA",
+    "clue": "Abnormally fast breathing rate, an early sign of pediatric respiratory distress",
+    "rationale": "In infants, a rising respiratory rate often precedes a drop in oxygen saturation — watch the trend, not just one number.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "STRIDOR",
+    "clue": "High-pitched, harsh sound on inspiration from upper airway narrowing",
+    "rationale": "A hallmark of croup or epiglottitis; worsening stridor at rest signals impending airway obstruction.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "REYE",
+    "clue": "___ syndrome: rare but serious brain and liver swelling linked to aspirin use during a viral illness",
+    "rationale": "Teach families to use acetaminophen or ibuprofen, never aspirin, for fever in children.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "PICA",
+    "clue": "Persistent eating of non-food substances like dirt, paint chips, or ice",
+    "rationale": "A red flag for iron deficiency and lead poisoning — screen lead levels in children who show it.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "CAPUT",
+    "clue": "___ succedaneum: localized newborn scalp swelling from birth pressure that crosses suture lines",
+    "rationale": "Unlike cephalhematoma, it resolves within days and is not bound by the suture line.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "KERNICTERUS",
+    "clue": "Irreversible brain damage from untreated severe hyperbilirubinemia depositing in the basal ganglia",
+    "rationale": "The preventable, devastating outcome that phototherapy for newborn jaundice is meant to avoid.",
+    "topic": "Pediatrics"
+  }
 ]
