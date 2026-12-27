@@ -1,170 +1,30 @@
 [
-  {
-    "word": "SEIZURE",
-    "clue": "Sudden abnormal electrical activity in the brain; the febrile type is common in toddlers",
-    "rationale": "Simple febrile seizures are generally self-limited and usually do not require long-term anticonvulsants.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "APGAR",
-    "clue": "Scoring system (0-10) that assesses a newborn at 1 and 5 minutes of life",
-    "rationale": "Mnemonic: Appearance, Pulse, Grimace, Activity, Respiration.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "MECONIUM",
-    "clue": "A newborn's first, tarry black-green stool",
-    "rationale": "Passage within 24-48 hours confirms bowel patency; delay can signal Hirschsprung disease or meconium ileus.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "JAUNDICE",
-    "clue": "Yellowing of skin and sclera from elevated bilirubin, common in newborns",
-    "rationale": "Physiologic jaundice appears after 24 hours of life; jaundice within the first 24 hours is pathologic and needs urgent workup.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "ECZEMA",
-    "clue": "Chronic, itchy inflamed skin condition (atopic dermatitis) common in infants",
-    "rationale": "Part of the 'atopic triad' with asthma and allergic rhinitis; keep skin moisturized and nails trimmed to prevent scratch infections.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "NYSTAGMUS",
-    "clue": "Involuntary, rhythmic eye movement sometimes seen with vision or neuro disorders",
-    "rationale": "Can be an early sign of visual impairment or a cerebellar/vestibular problem in infants.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "ENCOPRESIS",
-    "clue": "Involuntary fecal soiling past toilet-training age, often from chronic constipation",
-    "rationale": "Usually managed with bowel retraining, dietary fiber, and addressing stool-withholding behavior.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "HERNIA",
-    "clue": "Protrusion of bowel through a weak spot in the abdominal wall; the inguinal type is common in infant boys",
-    "rationale": "An incarcerated hernia that will not reduce is a surgical emergency.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "ATRESIA",
-    "clue": "Congenital absence or closure of a normal body passage, such as esophageal or biliary",
-    "rationale": "Esophageal atresia classically presents with excessive drooling and choking on the first feeding.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "DEHYDRATION",
-    "clue": "Fluid deficit assessed in children by skin turgor, mucous membranes, and a sunken fontanel",
-    "rationale": "Infants dehydrate faster than adults because a greater share of their body weight is water.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "OSTEOMYELITIS",
-    "clue": "Bone infection that in children often follows bacteremia, causing point tenderness and fever",
-    "rationale": "Staphylococcus aureus is the most common cause; treatment is prolonged IV antibiotics.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "MENINGITIS",
-    "clue": "Inflammation of the meninges; infants may show a bulging fontanel instead of classic neck stiffness",
-    "rationale": "Bacterial cases need droplet precautions and prompt antibiotics — a true pediatric emergency.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "EPISTAXIS",
-    "clue": "Nosebleed; common and usually benign in school-age children",
-    "rationale": "Teach caregivers to apply firm pressure to the soft part of the nose while leaning the child forward.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "IMPETIGO",
-    "clue": "Contagious bacterial skin infection with honey-colored crusted lesions",
-    "rationale": "Highly contagious by direct contact — exclude the child from school or daycare until 24 hours of antibiotics.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "SCABIES",
-    "clue": "Intensely itchy skin infestation caused by a burrowing mite",
-    "rationale": "Spreads through close contact; treat the whole household and wash linens in hot water.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "NEUROBLASTOMA",
-    "clue": "Solid tumor of sympathetic nervous tissue, often arising in the adrenal gland, usually before age 5",
-    "rationale": "May present as a firm, nontender abdominal mass that crosses the midline.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "WILMS",
-    "clue": "___ tumor: a kidney cancer of early childhood presenting as a painless abdominal mass",
-    "rationale": "Never palpate the abdomen repeatedly — it risks rupturing the encapsulated tumor and seeding cancer cells.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "CLUBFOOT",
-    "clue": "Congenital foot deformity (talipes equinovarus) turned inward and downward",
-    "rationale": "Treated early with serial casting (Ponseti method) to avoid surgery.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "HYPOSPADIAS",
-    "clue": "Congenital defect where the urethral opening is on the underside of the penis",
-    "rationale": "Circumcision is delayed because the foreskin may be needed for the surgical repair.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "CRYPTORCHIDISM",
-    "clue": "Failure of one or both testes to descend into the scrotum",
-    "rationale": "Usually corrected by orchiopexy before age 2 to preserve fertility and reduce cancer risk.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "TRISOMY",
-    "clue": "Having three copies of a chromosome instead of two, as in Down syndrome (___ 21)",
-    "rationale": "Trisomy 21 is linked with congenital heart defects, so a cardiac workup is routine at birth.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "MARASMUS",
-    "clue": "Severe protein-calorie malnutrition causing a wasted, 'wizened' appearance without edema",
-    "rationale": "Unlike kwashiorkor, marasmus lacks edema because overall caloric intake, not just protein, is deficient.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "TACHYPNEA",
-    "clue": "Abnormally fast breathing rate, an early sign of pediatric respiratory distress",
-    "rationale": "In infants, a rising respiratory rate often precedes a drop in oxygen saturation — watch the trend, not just one number.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "STRIDOR",
-    "clue": "High-pitched, harsh sound on inspiration from upper airway narrowing",
-    "rationale": "A hallmark of croup or epiglottitis; worsening stridor at rest signals impending airway obstruction.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "REYE",
-    "clue": "___ syndrome: rare but serious brain and liver swelling linked to aspirin use during a viral illness",
-    "rationale": "Teach families to use acetaminophen or ibuprofen, never aspirin, for fever in children.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "PICA",
-    "clue": "Persistent eating of non-food substances like dirt, paint chips, or ice",
-    "rationale": "A red flag for iron deficiency and lead poisoning — screen lead levels in children who show it.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "CAPUT",
-    "clue": "___ succedaneum: localized newborn scalp swelling from birth pressure that crosses suture lines",
-    "rationale": "Unlike cephalhematoma, it resolves within days and is not bound by the suture line.",
-    "topic": "Pediatrics"
-  },
-  {
-    "word": "KERNICTERUS",
-    "clue": "Irreversible brain damage from untreated severe hyperbilirubinemia depositing in the basal ganglia",
-    "rationale": "The preventable, devastating outcome that phototherapy for newborn jaundice is meant to avoid.",
-    "topic": "Pediatrics"
-  }
+  {"word": "CODE", "clue": "STAT call for a patient in cardiac or respiratory arrest", "rationale": "Begins with checking responsiveness and calling for help before starting compressions, per the BLS algorithm.", "topic": "Mixed Review"},
+  {"word": "MANIA", "clue": "Mood episode marked by elevated, expansive, or irritable energy", "rationale": "A hallmark of bipolar disorder; sleep disturbance and grandiosity are classic early signs.", "topic": "Mixed Review"},
+  {"word": "SODIUM", "clue": "Electrolyte with a normal range of about 135 to 145 mEq/L", "rationale": "Rapid correction of severe hyponatremia risks osmotic demyelination syndrome.", "topic": "Mixed Review"},
+  {"word": "LITHIUM", "clue": "Mood stabilizer requiring regular blood level monitoring", "rationale": "Its narrow therapeutic index means dehydration or NSAID use can quickly push levels into toxicity.", "topic": "Mixed Review"},
+  {"word": "ANXIETY", "clue": "Subjective feeling of apprehension or dread", "rationale": "Mild anxiety can actually sharpen focus, while severe or panic levels impair learning and coping.", "topic": "Mixed Review"},
+  {"word": "ALBUMIN", "clue": "Major plasma protein that maintains oncotic pressure", "rationale": "Low levels let fluid shift into tissue, producing dependent edema and ascites.", "topic": "Mixed Review"},
+  {"word": "DIGOXIN", "clue": "Cardiac glycoside that increases contractility and slows heart rate", "rationale": "Hold the dose and notify the provider if the apical pulse is below 60, since toxicity causes visual halos and arrhythmias.", "topic": "Mixed Review"},
+  {"word": "DROPLET", "clue": "Precaution type for pathogens like influenza and pertussis", "rationale": "Requires a surgical mask and staying within 3 to 6 feet, unlike the N95 needed for airborne isolation.", "topic": "Mixed Review"},
+  {"word": "ASYSTOLE", "clue": "Cardiac rhythm showing a flat line with no electrical activity", "rationale": "Not a shockable rhythm — CPR and epinephrine are the priority, not defibrillation.", "topic": "Mixed Review"},
+  {"word": "EMBOLISM", "clue": "A traveling clot or other mass that lodges in a vessel", "rationale": "A dislodged DVT that reaches the lungs causes a pulmonary embolism, a medical emergency.", "topic": "Mixed Review"},
+  {"word": "ISCHEMIA", "clue": "Reduced blood flow that deprives tissue of oxygen", "rationale": "Prolonged ischemia progresses to infarction, or permanent tissue death.", "topic": "Mixed Review"},
+  {"word": "ANTIBODY", "clue": "Protein produced by B cells to target a specific antigen", "rationale": "IgM rises first in an infection, followed by the longer-lasting IgG.", "topic": "Mixed Review"},
+  {"word": "AIRBORNE", "clue": "Precaution type requiring an N95 mask and negative-pressure room", "rationale": "Used for TB, measles, and varicella, which travel on tiny particles suspended in air.", "topic": "Mixed Review"},
+  {"word": "TROPONIN", "clue": "Cardiac biomarker that rises within hours of myocardial injury", "rationale": "More specific for cardiac damage than CK-MB, and stays elevated for days after an MI.", "topic": "Mixed Review"},
+  {"word": "DELUSION", "clue": "Fixed false belief not corrected by evidence or reason", "rationale": "Never argue a patient out of one directly — therapeutic communication focuses on the underlying feeling instead.", "topic": "Mixed Review"},
+  {"word": "ANALGESIC", "clue": "Medication category given specifically to relieve pain", "rationale": "The WHO pain ladder steps from nonopioid to opioid analgesics as pain severity climbs.", "topic": "Mixed Review"},
+  {"word": "ANHEDONIA", "clue": "Loss of interest or pleasure in previously enjoyed activities", "rationale": "A core diagnostic symptom of major depressive disorder, alongside depressed mood.", "topic": "Mixed Review"},
+  {"word": "BILIRUBIN", "clue": "Pigment from broken-down red blood cells that causes jaundice when elevated", "rationale": "Newborns are especially prone to buildup because their liver enzymes are still immature.", "topic": "Mixed Review"},
+  {"word": "SUBLINGUAL", "clue": "Route of administration placing a drug under the tongue", "rationale": "Nitroglycerin given this way bypasses first-pass liver metabolism for rapid chest-pain relief.", "topic": "Mixed Review"},
+  {"word": "INFARCTION", "clue": "Permanent death of tissue from prolonged oxygen deprivation", "rationale": "Time is muscle: a myocardial infarction destroys more heart tissue the longer blood flow stays blocked.", "topic": "Mixed Review"},
+  {"word": "HEMOSTASIS", "clue": "Process that stops bleeding through clot formation", "rationale": "Involves vascular spasm, platelet plug formation, and the coagulation cascade, in that order.", "topic": "Mixed Review"},
+  {"word": "CREATININE", "clue": "Waste product used to estimate kidney filtration", "rationale": "Rises later than BUN in renal injury but is a more reliable marker of true kidney function.", "topic": "Mixed Review"},
+  {"word": "DYSRHYTHMIA", "clue": "Abnormal heart rhythm detected on an ECG", "rationale": "Always correlate the strip with how the patient looks and feels before intervening.", "topic": "Mixed Review"},
+  {"word": "HYPOTENSION", "clue": "Blood pressure reading below about 90/60 mmHg", "rationale": "Orthostatic hypotension is checked by comparing lying, sitting, and standing readings.", "topic": "Mixed Review"},
+  {"word": "HYPERTENSION", "clue": "Sustained blood pressure at or above 130/80 mmHg", "rationale": "Often called the silent killer because it usually produces no symptoms until organ damage occurs.", "topic": "Mixed Review"},
+  {"word": "POLYPHARMACY", "clue": "Use of multiple medications, a major risk factor in older adults", "rationale": "Raises the risk of drug interactions and adverse effects, so reconciliation at every visit matters.", "topic": "Mixed Review"},
+  {"word": "FIBRILLATION", "clue": "Chaotic, disorganized electrical rhythm in the heart", "rationale": "Atrial fibrillation raises stroke risk from clot formation in the quivering atria.", "topic": "Mixed Review"},
+  {"word": "EXTRAVASATION", "clue": "Leakage of a vesicant IV medication into surrounding tissue", "rationale": "Stop the infusion immediately and leave the catheter in place to aspirate residual drug before removing it.", "topic": "Mixed Review"}
 ]
