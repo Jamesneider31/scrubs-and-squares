@@ -1,164 +1,158 @@
 [
   {
-    "word": "TRIAGE",
-    "clue": "Sorting patients by urgency of need, not order of arrival.",
-    "rationale": "Think \u201cmost urgent first,\u201d not \u201cfirst come, first served.\u201d",
-    "topic": "Prioritization"
+    "word": "MASTITIS",
+    "clue": "Inflammation or infection of breast tissue, often from a clogged duct or cracked nipple during breastfeeding.",
+    "rationale": "Teach moms to keep breastfeeding or pumping through it \u2014 milk stasis, not the milk itself, feeds the infection.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "DELEGATION",
-    "clue": "Assigning a task to another team member while keeping accountability for the outcome.",
-    "rationale": "Use the Five Rights: right task, circumstance, person, communication, and supervision.",
-    "topic": "Prioritization"
+    "word": "HELLP",
+    "clue": "Severe preeclampsia variant named for its hallmark lab triad.",
+    "rationale": "Hemolysis, Elevated Liver enzymes, Low Platelets \u2014 right-upper-quadrant pain in a pregnant patient is this until proven otherwise.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "DECOMPENSATE",
-    "clue": "What a patient does when the body can no longer compensate for worsening illness \u2014 a top-priority finding.",
-    "rationale": "A decompensating patient is reassessed and reported up the chain immediately \u2014 never \u201cwatch and wait.\u201d",
-    "topic": "Prioritization"
+    "word": "PREVIA",
+    "clue": "Placenta ___: the placenta implants over or near the cervical os, causing painless bright red bleeding.",
+    "rationale": "No vaginal exams or cervical checks until this is ruled out \u2014 a digital exam can trigger hemorrhage.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "PATENT",
-    "clue": "Term for an open, unobstructed airway.",
-    "rationale": "Always confirm airway patency before anything else \u2014 it's step one of the ABCs.",
-    "topic": "Prioritization"
+    "word": "ABRUPTION",
+    "clue": "Placental ___: premature separation of the placenta from the uterine wall, with painful dark bleeding and a rigid abdomen.",
+    "rationale": "Classic triad: sudden abdominal pain, dark vaginal bleeding, and a board-like, tender uterus.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "STAT",
-    "clue": "Order meaning \u201cimmediately.\u201d",
-    "rationale": "A STAT order is completed within minutes, not added to the back of the to-do list.",
-    "topic": "Prioritization"
+    "word": "ATONY",
+    "clue": "Uterine ___: failure of the uterus to contract firmly after birth, the leading cause of postpartum hemorrhage.",
+    "rationale": "Fundal massage first \u2014 a soft, boggy fundus is the tell.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "VITALS",
-    "clue": "Short term for temperature, pulse, respirations, and blood pressure.",
-    "rationale": "Abnormal vitals are reassessed before routine tasks, no matter how busy the shift is.",
-    "topic": "Prioritization"
+    "word": "SUBINVOLUTION",
+    "clue": "Delayed return of the uterus to its pre-pregnancy size and position after birth.",
+    "rationale": "Retained placental fragments or infection are common culprits; the fundus stays higher than expected for the postpartum day.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "SEVERITY",
-    "clue": "How serious a condition is \u2014 a key factor in ranking patient needs.",
-    "rationale": "The more severe and the more likely to worsen, the higher the priority.",
-    "topic": "Prioritization"
+    "word": "TACHYSYSTOLE",
+    "clue": "More than 5 contractions in 10 minutes, averaged over 30 minutes \u2014 a red flag on the fetal monitor strip.",
+    "rationale": "Reduces placental perfusion between contractions; stop the oxytocin infusion if this occurs.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "WORSENING",
-    "clue": "A trend that should always move a patient up the priority list.",
-    "rationale": "A trend matters more than a single number \u2014 compare every reading to baseline.",
-    "topic": "Prioritization"
+    "word": "BRADYCARDIA",
+    "clue": "Fetal heart rate sustained below 110 beats per minute for 10 minutes or more.",
+    "rationale": "Reposition the mother to left lateral, give oxygen, and stop oxytocin \u2014 think cord compression or uteroplacental insufficiency.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "CRITICAL",
-    "clue": "Classification for a patient whose condition is unstable and life-threatening.",
-    "rationale": "Critical patients are assigned to the most experienced nurse available.",
-    "topic": "Prioritization"
+    "word": "DECELERATION",
+    "clue": "A temporary drop in fetal heart rate below baseline, classified as early, late, or variable by its timing with contractions.",
+    "rationale": "Late ones are the worrisome ones \u2014 'late equals low oxygen,' signaling uteroplacental insufficiency.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "NONURGENT",
-    "clue": "Triage category for a patient who can safely wait.",
-    "rationale": "A low-acuity need like a stable dressing change can wait behind emergent ones.",
-    "topic": "Prioritization"
+    "word": "GRUNTING",
+    "clue": "An audible newborn sound on expiration that signals respiratory distress as the infant tries to keep alveoli open.",
+    "rationale": "Grunting, flaring, and retracting together scream increased work of breathing \u2014 notify the provider immediately.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "TRANSFER",
-    "clue": "Moving a patient to a higher or lower level of care.",
-    "rationale": "A higher level of care is requested the moment a patient exceeds the unit's capability.",
-    "topic": "Prioritization"
+    "word": "RETRACTIONS",
+    "clue": "Visible pulling-in of the chest wall between or under the ribs, a sign of increased work of breathing in a newborn.",
+    "rationale": "Common with surfactant deficiency in preterm infants \u2014 watch for it alongside grunting and nasal flaring.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "DISCHARGE",
-    "clue": "Priority task of preparing a stable patient to go home.",
-    "rationale": "Discharge teaching is scheduled around, not instead of, unstable patients' needs.",
-    "topic": "Prioritization"
+    "word": "CEPHALHEMATOMA",
+    "clue": "Localized bleeding between a newborn's skull bone and its periosteum that does not cross suture lines.",
+    "rationale": "Unlike caput succedaneum, this swelling stops abruptly at the suture line and can take weeks to resolve, raising jaundice risk as the blood breaks down.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "CHARGENURSE",
-    "clue": "The RN responsible for making assignments and coordinating the unit's workload.",
-    "rationale": "Assignments should match acuity to each staff member's skill, not just an even patient count.",
-    "topic": "Prioritization"
+    "word": "CAPUT",
+    "clue": "___ succedaneum: diffuse swelling of the newborn scalp from pressure during birth, crossing suture lines.",
+    "rationale": "Resolves within days \u2014 remember it 'crosses' sutures, unlike a cephalhematoma.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "COLLABORATE",
-    "clue": "Working with other disciplines, like PT or RT, to meet a patient's needs.",
-    "rationale": "Interprofessional rounds keep every discipline's priorities aligned for the patient.",
-    "topic": "Prioritization"
+    "word": "NUCHAL",
+    "clue": "___ cord: umbilical cord wrapped around the fetal neck.",
+    "rationale": "Often benign but can cause variable decelerations on the monitor as the cord compresses.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "MULTITASKING",
-    "clue": "Juggling several patient needs at once \u2014 a core prioritization skill.",
-    "rationale": "Cluster care tasks together to multitask safely without skipping a step.",
-    "topic": "Prioritization"
+    "word": "OLIGOHYDRAMNIOS",
+    "clue": "Abnormally low amniotic fluid volume, often linked to fetal renal problems or placental insufficiency.",
+    "rationale": "Too little fluid often means too little fetal urine output \u2014 associated with growth restriction and cord compression.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "CONTAGIOUS",
-    "clue": "Term for an infection risk that should move isolation precautions up the list.",
-    "rationale": "A suspected airborne illness gets isolated before anything else is addressed in the room.",
-    "topic": "Prioritization"
+    "word": "POLYHYDRAMNIOS",
+    "clue": "Excess amniotic fluid volume, associated with maternal diabetes or fetal GI anomalies that prevent normal swallowing.",
+    "rationale": "Fetal hyperglycemia from a diabetic mother drives fetal polyuria \u2014 more fetal urine, more fluid.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "PRECAUTIONS",
-    "clue": "Droplet, contact, and airborne ___ \u2014 followed to protect patients from the spread of infection.",
-    "rationale": "Don gloves and gown before entering a contact-precautions room, every single time.",
-    "topic": "Prioritization"
+    "word": "HYPERBILIRUBINEMIA",
+    "clue": "Elevated bilirubin in the newborn's blood, producing the yellow skin and sclera of jaundice.",
+    "rationale": "Phototherapy converts unconjugated bilirubin into a water-soluble form the newborn can excrete \u2014 keep the eyes shielded during treatment.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "COMPETENCY",
-    "clue": "A nurse's demonstrated ability to safely perform a skill before it can be delegated.",
-    "rationale": "Never delegate a task to someone whose competency for it hasn't been validated.",
-    "topic": "Prioritization"
+    "word": "OXYTOCIN",
+    "clue": "Hormone or medication used to induce or augment labor by stimulating uterine contractions.",
+    "rationale": "Always given by infusion pump and titrated to the contraction pattern \u2014 stop it first if tachysystole or fetal distress appears.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "NEGLIGENCE",
-    "clue": "Failing to act with the care a reasonably prudent nurse would \u2014 a legal risk of poor prioritization.",
-    "rationale": "The four elements are duty, breach, causation, and damages.",
-    "topic": "Prioritization"
+    "word": "BISHOP",
+    "clue": "___ score: a scoring system assessing cervical readiness \u2014 dilation, effacement, station, consistency, position \u2014 before inducing labor.",
+    "rationale": "A higher score predicts a more successful induction \u2014 think of it as the cervix's report card.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "HYPOXIA",
-    "clue": "Low blood oxygen level that always takes priority over a non-urgent request.",
-    "rationale": "Confusion can be an early sign of hypoxia, not just old age or dementia.",
-    "topic": "Prioritization"
+    "word": "EMESIS",
+    "clue": "The act of vomiting; hyperemesis gravidarum is a severe, persistent form seen in early pregnancy.",
+    "rationale": "Severe cases risk dehydration and electrolyte imbalance, sometimes needing IV fluids or antiemetics.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "TACHYCARDIA",
-    "clue": "Abnormally fast heart rate that can signal a deteriorating patient.",
-    "rationale": "A heart rate over 100 BPM in a deteriorating patient is reported right away.",
-    "topic": "Prioritization"
+    "word": "PALLOR",
+    "clue": "Abnormal paleness of the skin, a sign nurses watch for with postpartum or antepartum hemorrhage.",
+    "rationale": "Pair it with a rising heart rate and falling blood pressure to catch early hypovolemic shock.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "ANAPHYLAXIS",
-    "clue": "A sudden, severe allergic reaction that is always the top priority in the room.",
-    "rationale": "Epinephrine is given immediately \u2014 airway swelling can close off breathing in minutes.",
-    "topic": "Prioritization"
+    "word": "ANEMIA",
+    "clue": "Low red blood cell count or hemoglobin, common in pregnancy due to plasma volume expansion diluting red cells.",
+    "rationale": "Physiologic anemia of pregnancy is expected, but iron and folic acid supplementation still matter for true deficiency.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "HEMORRHAGE",
-    "clue": "Uncontrolled bleeding \u2014 an airway, breathing, and circulation emergency.",
-    "rationale": "Uncontrolled bleeding is the \u201cC\u201d in ABC \u2014 addressed before pain or comfort needs.",
-    "topic": "Prioritization"
+    "word": "EDEMA",
+    "clue": "Swelling from fluid in the tissues; sudden facial or hand swelling in pregnancy can signal preeclampsia.",
+    "rationale": "Dependent ankle swelling late in pregnancy is normal, but sudden facial or hand edema is not \u2014 check blood pressure and urine protein.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "OUTCOME",
-    "clue": "The measurable result of care, evaluated in the last step of the nursing process.",
-    "rationale": "The \u201cE\u201d in ADPIE: outcomes are measured against the goals set in planning.",
-    "topic": "Prioritization"
+    "word": "ERYTHEMA",
+    "clue": "___ toxicum: a common, benign newborn rash with red blotches and a central white or yellow papule.",
+    "rationale": "Reassure parents \u2014 despite its alarming look, this rash resolves on its own within a week or two.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "RESOURCE",
-    "clue": "Staff, equipment, or time \u2014 something a nurse manages wisely when prioritizing.",
-    "rationale": "Smart prioritization means using equipment and staff time where they're needed most, not just first.",
-    "topic": "Prioritization"
+    "word": "LANUGO",
+    "clue": "Fine, soft hair covering a preterm newborn's body, usually shed by term.",
+    "rationale": "Its presence helps estimate gestational age \u2014 more lanugo generally means an earlier gestational age.",
+    "topic": "Maternal/Newborn"
   },
   {
-    "word": "WORKLOAD",
-    "clue": "The total amount of patient care responsibilities assigned to one nurse.",
-    "rationale": "An uneven workload is flagged to the charge nurse before it becomes unsafe.",
-    "topic": "Prioritization"
-  },
-  {
-    "word": "NOTIFY",
-    "clue": "What a nurse must do for the provider when a patient's status changes significantly.",
-    "rationale": "Use SBAR to notify the provider so nothing urgent gets lost in the handoff.",
-    "topic": "Prioritization"
+    "word": "QUICKENING",
+    "clue": "The mother's first perception of fetal movement, typically felt in the second trimester.",
+    "rationale": "A helpful dating clue, but it's subjective and varies widely between first-time and experienced mothers.",
+    "topic": "Maternal/Newborn"
   }
 ]
