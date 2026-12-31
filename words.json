@@ -1,158 +1,158 @@
 [
   {
-    "word": "MASTITIS",
-    "clue": "Inflammation or infection of breast tissue, often from a clogged duct or cracked nipple during breastfeeding.",
-    "rationale": "Teach moms to keep breastfeeding or pumping through it \u2014 milk stasis, not the milk itself, feeds the infection.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "HELLP",
-    "clue": "Severe preeclampsia variant named for its hallmark lab triad.",
-    "rationale": "Hemolysis, Elevated Liver enzymes, Low Platelets \u2014 right-upper-quadrant pain in a pregnant patient is this until proven otherwise.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "PREVIA",
-    "clue": "Placenta ___: the placenta implants over or near the cervical os, causing painless bright red bleeding.",
-    "rationale": "No vaginal exams or cervical checks until this is ruled out \u2014 a digital exam can trigger hemorrhage.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "ABRUPTION",
-    "clue": "Placental ___: premature separation of the placenta from the uterine wall, with painful dark bleeding and a rigid abdomen.",
-    "rationale": "Classic triad: sudden abdominal pain, dark vaginal bleeding, and a board-like, tender uterus.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "ATONY",
-    "clue": "Uterine ___: failure of the uterus to contract firmly after birth, the leading cause of postpartum hemorrhage.",
-    "rationale": "Fundal massage first \u2014 a soft, boggy fundus is the tell.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "SUBINVOLUTION",
-    "clue": "Delayed return of the uterus to its pre-pregnancy size and position after birth.",
-    "rationale": "Retained placental fragments or infection are common culprits; the fundus stays higher than expected for the postpartum day.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "TACHYSYSTOLE",
-    "clue": "More than 5 contractions in 10 minutes, averaged over 30 minutes \u2014 a red flag on the fetal monitor strip.",
-    "rationale": "Reduces placental perfusion between contractions; stop the oxytocin infusion if this occurs.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "BRADYCARDIA",
-    "clue": "Fetal heart rate sustained below 110 beats per minute for 10 minutes or more.",
-    "rationale": "Reposition the mother to left lateral, give oxygen, and stop oxytocin \u2014 think cord compression or uteroplacental insufficiency.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "DECELERATION",
-    "clue": "A temporary drop in fetal heart rate below baseline, classified as early, late, or variable by its timing with contractions.",
-    "rationale": "Late ones are the worrisome ones \u2014 'late equals low oxygen,' signaling uteroplacental insufficiency.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "GRUNTING",
-    "clue": "An audible newborn sound on expiration that signals respiratory distress as the infant tries to keep alveoli open.",
-    "rationale": "Grunting, flaring, and retracting together scream increased work of breathing \u2014 notify the provider immediately.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "RETRACTIONS",
-    "clue": "Visible pulling-in of the chest wall between or under the ribs, a sign of increased work of breathing in a newborn.",
-    "rationale": "Common with surfactant deficiency in preterm infants \u2014 watch for it alongside grunting and nasal flaring.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "CEPHALHEMATOMA",
-    "clue": "Localized bleeding between a newborn's skull bone and its periosteum that does not cross suture lines.",
-    "rationale": "Unlike caput succedaneum, this swelling stops abruptly at the suture line and can take weeks to resolve, raising jaundice risk as the blood breaks down.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "CAPUT",
-    "clue": "___ succedaneum: diffuse swelling of the newborn scalp from pressure during birth, crossing suture lines.",
-    "rationale": "Resolves within days \u2014 remember it 'crosses' sutures, unlike a cephalhematoma.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "NUCHAL",
-    "clue": "___ cord: umbilical cord wrapped around the fetal neck.",
-    "rationale": "Often benign but can cause variable decelerations on the monitor as the cord compresses.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "OLIGOHYDRAMNIOS",
-    "clue": "Abnormally low amniotic fluid volume, often linked to fetal renal problems or placental insufficiency.",
-    "rationale": "Too little fluid often means too little fetal urine output \u2014 associated with growth restriction and cord compression.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "POLYHYDRAMNIOS",
-    "clue": "Excess amniotic fluid volume, associated with maternal diabetes or fetal GI anomalies that prevent normal swallowing.",
-    "rationale": "Fetal hyperglycemia from a diabetic mother drives fetal polyuria \u2014 more fetal urine, more fluid.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "HYPERBILIRUBINEMIA",
-    "clue": "Elevated bilirubin in the newborn's blood, producing the yellow skin and sclera of jaundice.",
-    "rationale": "Phototherapy converts unconjugated bilirubin into a water-soluble form the newborn can excrete \u2014 keep the eyes shielded during treatment.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "OXYTOCIN",
-    "clue": "Hormone or medication used to induce or augment labor by stimulating uterine contractions.",
-    "rationale": "Always given by infusion pump and titrated to the contraction pattern \u2014 stop it first if tachysystole or fetal distress appears.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "BISHOP",
-    "clue": "___ score: a scoring system assessing cervical readiness \u2014 dilation, effacement, station, consistency, position \u2014 before inducing labor.",
-    "rationale": "A higher score predicts a more successful induction \u2014 think of it as the cervix's report card.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "EMESIS",
-    "clue": "The act of vomiting; hyperemesis gravidarum is a severe, persistent form seen in early pregnancy.",
-    "rationale": "Severe cases risk dehydration and electrolyte imbalance, sometimes needing IV fluids or antiemetics.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "PALLOR",
-    "clue": "Abnormal paleness of the skin, a sign nurses watch for with postpartum or antepartum hemorrhage.",
-    "rationale": "Pair it with a rising heart rate and falling blood pressure to catch early hypovolemic shock.",
-    "topic": "Maternal/Newborn"
-  },
-  {
-    "word": "ANEMIA",
-    "clue": "Low red blood cell count or hemoglobin, common in pregnancy due to plasma volume expansion diluting red cells.",
-    "rationale": "Physiologic anemia of pregnancy is expected, but iron and folic acid supplementation still matter for true deficiency.",
-    "topic": "Maternal/Newborn"
+    "word": "SEPSIS",
+    "clue": "Life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+    "rationale": "qSOFA and rising lactate are red flags \u2014 start the sepsis bundle and antibiotics within the first hour.",
+    "topic": "Med-Surg"
   },
   {
     "word": "EDEMA",
-    "clue": "Swelling from fluid in the tissues; sudden facial or hand swelling in pregnancy can signal preeclampsia.",
-    "rationale": "Dependent ankle swelling late in pregnancy is normal, but sudden facial or hand edema is not \u2014 check blood pressure and urine protein.",
-    "topic": "Maternal/Newborn"
+    "clue": "Swelling from excess fluid trapped in body tissues.",
+    "rationale": "Pitting edema that leaves a dent is graded 1+ to 4+ and tracks with how long the dent lingers.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "ERYTHEMA",
-    "clue": "___ toxicum: a common, benign newborn rash with red blotches and a central white or yellow papule.",
-    "rationale": "Reassure parents \u2014 despite its alarming look, this rash resolves on its own within a week or two.",
-    "topic": "Maternal/Newborn"
+    "word": "PALLOR",
+    "clue": "Unusual paleness of the skin, often a sign of poor perfusion or anemia.",
+    "rationale": "Check the mucous membranes and conjunctiva in darker-skinned patients, where pallor is easy to miss on the face alone.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "LANUGO",
-    "clue": "Fine, soft hair covering a preterm newborn's body, usually shed by term.",
-    "rationale": "Its presence helps estimate gestational age \u2014 more lanugo generally means an earlier gestational age.",
-    "topic": "Maternal/Newborn"
+    "word": "TRIAGE",
+    "clue": "Sorting patients by the urgency of their condition to decide order of care.",
+    "rationale": "Emergent, urgent, non-urgent \u2014 the sickest patient is treated first, not the one who arrived first.",
+    "topic": "Med-Surg"
   },
   {
-    "word": "QUICKENING",
-    "clue": "The mother's first perception of fetal movement, typically felt in the second trimester.",
-    "rationale": "A helpful dating clue, but it's subjective and varies widely between first-time and experienced mothers.",
-    "topic": "Maternal/Newborn"
+    "word": "EMESIS",
+    "clue": "The medical term for vomiting.",
+    "rationale": "Coffee-ground emesis signals old, digested blood \u2014 think slow upper GI bleed, not a fresh one.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ANEMIA",
+    "clue": "A deficiency of red blood cells or hemoglobin that limits oxygen delivery to tissues.",
+    "rationale": "Fatigue, pallor, and tachycardia are the body's way of compensating for low oxygen-carrying capacity.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "EMBOLUS",
+    "clue": "A clot or other mass that travels through the bloodstream and lodges elsewhere.",
+    "rationale": "A dislodged DVT that reaches the lungs becomes a pulmonary embolus \u2014 sudden dyspnea and pleuritic chest pain are the classic warning.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "INFARCT",
+    "clue": "An area of tissue death caused by a sudden loss of blood supply.",
+    "rationale": "Time is muscle \u2014 a myocardial infarct's damage grows the longer reperfusion is delayed.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ISCHEMIA",
+    "clue": "Restricted blood flow to tissue, reducing oxygen and nutrient delivery.",
+    "rationale": "Reversible if caught early; left too long, ischemic tissue progresses to infarction.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "HYPOXIA",
+    "clue": "Inadequate oxygen reaching body tissues.",
+    "rationale": "Restlessness and confusion are often the earliest sign of hypoxia \u2014 don't wait for the pulse ox to confirm it.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ATELECTASIS",
+    "clue": "Partial or complete collapse of lung tissue, commonly seen post-op.",
+    "rationale": "Incentive spirometry and early ambulation after surgery are aimed squarely at preventing this.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "CONTRACTURE",
+    "clue": "Permanent tightening of muscle, tendon, or skin that limits joint motion.",
+    "rationale": "Range-of-motion exercises and proper positioning in immobile patients are the key prevention.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "DEBRIDEMENT",
+    "clue": "Removal of dead or damaged tissue from a wound to promote healing.",
+    "rationale": "Necrotic tissue is a bacterial breeding ground \u2014 clearing it is often the first step before a wound can close.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "PARACENTESIS",
+    "clue": "A procedure to withdraw fluid from the abdominal cavity.",
+    "rationale": "Have the patient void beforehand to empty the bladder and reduce the risk of bowel or bladder puncture.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ANASARCA",
+    "clue": "Severe, generalized whole-body edema.",
+    "rationale": "A hallmark of advanced heart failure or nephrotic syndrome from profound fluid overload.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "CREPITUS",
+    "clue": "A crackling or grating sensation felt under the skin or in a joint.",
+    "rationale": "Subcutaneous crepitus around the chest after trauma suggests air trapped under the skin from a pneumothorax.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "DIAPHORESIS",
+    "clue": "Profuse, often sudden, sweating.",
+    "rationale": "Cool, clammy diaphoresis alongside chest pain is a classic sympathetic response seen in MI.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "HEMOPTYSIS",
+    "clue": "Coughing up blood or blood-streaked sputum from the respiratory tract.",
+    "rationale": "Distinguish it from hematemesis \u2014 hemoptysis is frothy and alkaline, coming from the lungs, not the gut.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "NEPHROTOXIC",
+    "clue": "Describes a substance or drug capable of damaging the kidneys.",
+    "rationale": "Aminoglycosides and NSAIDs are classic nephrotoxic agents \u2014 monitor creatinine and urine output closely.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "HEPATOTOXIC",
+    "clue": "Describes a substance that causes liver damage.",
+    "rationale": "Acetaminophen in overdose is the textbook hepatotoxic agent \u2014 N-acetylcysteine is the antidote.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "EXTRAVASATION",
+    "clue": "Leakage of IV fluid or medication into surrounding tissue instead of the vein.",
+    "rationale": "Vesicant chemo drugs cause tissue necrosis when this happens, so the infusion is stopped immediately.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ANASTOMOSIS",
+    "clue": "A surgical connection made between two sections of bowel, vessel, or duct.",
+    "rationale": "Watch for a leak at the anastomosis site \u2014 fever and abdominal pain in the days after bowel surgery are red flags.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "BORBORYGMI",
+    "clue": "The rumbling or gurgling sounds made by movement of gas through the intestines.",
+    "rationale": "Hyperactive borborygmi can point to early bowel obstruction or gastroenteritis.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "EXSANGUINATION",
+    "clue": "Severe blood loss to the point of being life-threatening.",
+    "rationale": "Direct pressure and rapid transfusion protocols exist specifically to stop this cascade in trauma.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "ORTHOPNEA",
+    "clue": "Shortness of breath that occurs when lying flat and improves when sitting up.",
+    "rationale": "Ask how many pillows a patient sleeps on \u2014 it's a quick bedside clue to worsening heart failure.",
+    "topic": "Med-Surg"
+  },
+  {
+    "word": "PRURITUS",
+    "clue": "The medical term for itching.",
+    "rationale": "Uremic pruritus in renal failure comes from retained waste products irritating the skin, not a rash.",
+    "topic": "Med-Surg"
   }
 ]
