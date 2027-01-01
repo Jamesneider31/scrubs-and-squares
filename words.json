@@ -1,158 +1,30 @@
 [
-  {
-    "word": "SEPSIS",
-    "clue": "Life-threatening organ dysfunction caused by a dysregulated host response to infection.",
-    "rationale": "qSOFA and rising lactate are red flags \u2014 start the sepsis bundle and antibiotics within the first hour.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EDEMA",
-    "clue": "Swelling from excess fluid trapped in body tissues.",
-    "rationale": "Pitting edema that leaves a dent is graded 1+ to 4+ and tracks with how long the dent lingers.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "PALLOR",
-    "clue": "Unusual paleness of the skin, often a sign of poor perfusion or anemia.",
-    "rationale": "Check the mucous membranes and conjunctiva in darker-skinned patients, where pallor is easy to miss on the face alone.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "TRIAGE",
-    "clue": "Sorting patients by the urgency of their condition to decide order of care.",
-    "rationale": "Emergent, urgent, non-urgent \u2014 the sickest patient is treated first, not the one who arrived first.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EMESIS",
-    "clue": "The medical term for vomiting.",
-    "rationale": "Coffee-ground emesis signals old, digested blood \u2014 think slow upper GI bleed, not a fresh one.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ANEMIA",
-    "clue": "A deficiency of red blood cells or hemoglobin that limits oxygen delivery to tissues.",
-    "rationale": "Fatigue, pallor, and tachycardia are the body's way of compensating for low oxygen-carrying capacity.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EMBOLUS",
-    "clue": "A clot or other mass that travels through the bloodstream and lodges elsewhere.",
-    "rationale": "A dislodged DVT that reaches the lungs becomes a pulmonary embolus \u2014 sudden dyspnea and pleuritic chest pain are the classic warning.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "INFARCT",
-    "clue": "An area of tissue death caused by a sudden loss of blood supply.",
-    "rationale": "Time is muscle \u2014 a myocardial infarct's damage grows the longer reperfusion is delayed.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ISCHEMIA",
-    "clue": "Restricted blood flow to tissue, reducing oxygen and nutrient delivery.",
-    "rationale": "Reversible if caught early; left too long, ischemic tissue progresses to infarction.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HYPOXIA",
-    "clue": "Inadequate oxygen reaching body tissues.",
-    "rationale": "Restlessness and confusion are often the earliest sign of hypoxia \u2014 don't wait for the pulse ox to confirm it.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ATELECTASIS",
-    "clue": "Partial or complete collapse of lung tissue, commonly seen post-op.",
-    "rationale": "Incentive spirometry and early ambulation after surgery are aimed squarely at preventing this.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "CONTRACTURE",
-    "clue": "Permanent tightening of muscle, tendon, or skin that limits joint motion.",
-    "rationale": "Range-of-motion exercises and proper positioning in immobile patients are the key prevention.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "DEBRIDEMENT",
-    "clue": "Removal of dead or damaged tissue from a wound to promote healing.",
-    "rationale": "Necrotic tissue is a bacterial breeding ground \u2014 clearing it is often the first step before a wound can close.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "PARACENTESIS",
-    "clue": "A procedure to withdraw fluid from the abdominal cavity.",
-    "rationale": "Have the patient void beforehand to empty the bladder and reduce the risk of bowel or bladder puncture.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ANASARCA",
-    "clue": "Severe, generalized whole-body edema.",
-    "rationale": "A hallmark of advanced heart failure or nephrotic syndrome from profound fluid overload.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "CREPITUS",
-    "clue": "A crackling or grating sensation felt under the skin or in a joint.",
-    "rationale": "Subcutaneous crepitus around the chest after trauma suggests air trapped under the skin from a pneumothorax.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "DIAPHORESIS",
-    "clue": "Profuse, often sudden, sweating.",
-    "rationale": "Cool, clammy diaphoresis alongside chest pain is a classic sympathetic response seen in MI.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HEMOPTYSIS",
-    "clue": "Coughing up blood or blood-streaked sputum from the respiratory tract.",
-    "rationale": "Distinguish it from hematemesis \u2014 hemoptysis is frothy and alkaline, coming from the lungs, not the gut.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "NEPHROTOXIC",
-    "clue": "Describes a substance or drug capable of damaging the kidneys.",
-    "rationale": "Aminoglycosides and NSAIDs are classic nephrotoxic agents \u2014 monitor creatinine and urine output closely.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "HEPATOTOXIC",
-    "clue": "Describes a substance that causes liver damage.",
-    "rationale": "Acetaminophen in overdose is the textbook hepatotoxic agent \u2014 N-acetylcysteine is the antidote.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EXTRAVASATION",
-    "clue": "Leakage of IV fluid or medication into surrounding tissue instead of the vein.",
-    "rationale": "Vesicant chemo drugs cause tissue necrosis when this happens, so the infusion is stopped immediately.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ANASTOMOSIS",
-    "clue": "A surgical connection made between two sections of bowel, vessel, or duct.",
-    "rationale": "Watch for a leak at the anastomosis site \u2014 fever and abdominal pain in the days after bowel surgery are red flags.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "BORBORYGMI",
-    "clue": "The rumbling or gurgling sounds made by movement of gas through the intestines.",
-    "rationale": "Hyperactive borborygmi can point to early bowel obstruction or gastroenteritis.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "EXSANGUINATION",
-    "clue": "Severe blood loss to the point of being life-threatening.",
-    "rationale": "Direct pressure and rapid transfusion protocols exist specifically to stop this cascade in trauma.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "ORTHOPNEA",
-    "clue": "Shortness of breath that occurs when lying flat and improves when sitting up.",
-    "rationale": "Ask how many pillows a patient sleeps on \u2014 it's a quick bedside clue to worsening heart failure.",
-    "topic": "Med-Surg"
-  },
-  {
-    "word": "PRURITUS",
-    "clue": "The medical term for itching.",
-    "rationale": "Uremic pruritus in renal failure comes from retained waste products irritating the skin, not a rash.",
-    "topic": "Med-Surg"
-  }
+  {"word": "GAIT", "clue": "Manner of walking assessed before discharge to prevent falls", "rationale": "An unsteady gait is a key fall-risk finding that triggers interventions like a gait belt or walker.", "topic": "Fundamentals"},
+  {"word": "VOID", "clue": "Verb nurses use for urinating; charted as output", "rationale": "Documenting the time and amount of each void helps catch urinary retention early.", "topic": "Fundamentals"},
+  {"word": "ENEMA", "clue": "Rectal instillation of fluid to relieve constipation or prep for a procedure", "rationale": "A cleansing enema works by stimulating peristalsis and softening stool.", "topic": "Fundamentals"},
+  {"word": "JUSTICE", "clue": "Ethical principle of fair and equitable treatment of all patients", "rationale": "Justice guides nurses to allocate care and resources without bias.", "topic": "Fundamentals"},
+  {"word": "SYNCOPE", "clue": "Brief loss of consciousness from reduced cerebral blood flow", "rationale": "Orthostatic syncope is why nurses dangle patients before first ambulation.", "topic": "Fundamentals"},
+  {"word": "PYREXIA", "clue": "Clinical term for fever", "rationale": "Pyrexia above 38\u00b0C (100.4\u00b0F) warrants reassessment and possibly an antipyretic.", "topic": "Fundamentals"},
+  {"word": "DYSURIA", "clue": "Painful or difficult urination", "rationale": "Dysuria with urgency and frequency is the classic UTI triad.", "topic": "Fundamentals"},
+  {"word": "PURPURA", "clue": "Purple skin discoloration from bleeding under the skin, larger than petechiae", "rationale": "Purpura can signal a clotting disorder or anticoagulant toxicity.", "topic": "Fundamentals"},
+  {"word": "CACHEXIA", "clue": "Severe wasting and muscle loss seen in chronic illness", "rationale": "Cachexia reflects a catabolic state that calorie counts alone can't reverse.", "topic": "Fundamentals"},
+  {"word": "HEMATOMA", "clue": "Localized collection of clotted blood under the skin", "rationale": "An expanding hematoma after a procedure can signal active bleeding.", "topic": "Fundamentals"},
+  {"word": "ABRASION", "clue": "Superficial skin injury from scraping, like a rug burn", "rationale": "Even a minor abrasion needs cleaning to prevent secondary infection.", "topic": "Fundamentals"},
+  {"word": "ADVOCACY", "clue": "Nurse's role of speaking up for a patient's wishes and rights", "rationale": "Patient advocacy is core to the nurse's ethical and legal scope of practice.", "topic": "Fundamentals"},
+  {"word": "CATHETER", "clue": "Tube inserted to drain the bladder", "rationale": "An indwelling catheter raises CAUTI risk, so it's removed as soon as possible.", "topic": "Fundamentals"},
+  {"word": "NOCTURIA", "clue": "Waking at night to urinate", "rationale": "New-onset nocturia in an older adult can point to heart failure or BPH.", "topic": "Fundamentals"},
+  {"word": "DYSPHAGIA", "clue": "Difficulty swallowing that raises aspiration risk", "rationale": "Dysphagia screening before oral intake helps prevent aspiration pneumonia.", "topic": "Fundamentals"},
+  {"word": "IMPACTION", "clue": "Hardened, immovable mass of stool stuck in the rectum", "rationale": "A fecal impaction can paradoxically cause liquid stool to leak around it.", "topic": "Fundamentals"},
+  {"word": "PETECHIAE", "clue": "Tiny pinpoint red or purple spots from capillary bleeding", "rationale": "New petechiae can be an early sign of thrombocytopenia.", "topic": "Fundamentals"},
+  {"word": "LITHOTOMY", "clue": "Position with legs raised and supported in stirrups", "rationale": "Lithotomy position is used for pelvic exams and vaginal deliveries.", "topic": "Fundamentals"},
+  {"word": "ELOPEMENT", "clue": "When a confused patient leaves a unit unsupervised", "rationale": "Elopement risk is why wandering patients get door alarms and frequent checks.", "topic": "Fundamentals"},
+  {"word": "SECLUSION", "clue": "Confining a patient alone for safety, as a last-resort intervention", "rationale": "Seclusion requires strict time limits, documentation, and the least-restrictive standard.", "topic": "Fundamentals"},
+  {"word": "ASPIRATION", "clue": "Inhalation of food, fluid, or secretions into the airway", "rationale": "Upright positioning during meals lowers aspiration risk in dysphagia patients.", "topic": "Fundamentals"},
+  {"word": "FLATULENCE", "clue": "Passage of intestinal gas", "rationale": "Early flatulence after abdominal surgery signals the return of bowel motility.", "topic": "Fundamentals"},
+  {"word": "ECCHYMOSIS", "clue": "Bruise; blood leaking into tissue from broken vessels", "rationale": "Ecchymosis that appears without trauma can flag a bleeding or clotting problem.", "topic": "Fundamentals"},
+  {"word": "LACERATION", "clue": "Jagged, torn wound through the skin", "rationale": "A deep laceration is assessed for bleeding control before closure.", "topic": "Fundamentals"},
+  {"word": "EXCORIATION", "clue": "Linear scratch or raw area from scratching or friction", "rationale": "Excoriation from diarrhea or incontinence needs a barrier cream to protect skin.", "topic": "Fundamentals"},
+  {"word": "MALPRACTICE", "clue": "Professional negligence that breaches the standard of care and causes harm", "rationale": "Malpractice requires duty, breach, causation, and damages \u2014 the four elements of negligence.", "topic": "Fundamentals"},
+  {"word": "GASTROSTOMY", "clue": "Surgically created opening into the stomach for feeding", "rationale": "A gastrostomy (G-tube) is used for long-term enteral nutrition.", "topic": "Fundamentals"},
+  {"word": "NASOGASTRIC", "clue": "Describes a tube passed through the nose into the stomach", "rationale": "Checking nasogastric tube placement before feeding helps prevent aspiration.", "topic": "Fundamentals"}
 ]
