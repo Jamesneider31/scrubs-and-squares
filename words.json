@@ -1,30 +1,170 @@
 [
-  {"word": "GAIT", "clue": "Manner of walking assessed before discharge to prevent falls", "rationale": "An unsteady gait is a key fall-risk finding that triggers interventions like a gait belt or walker.", "topic": "Fundamentals"},
-  {"word": "VOID", "clue": "Verb nurses use for urinating; charted as output", "rationale": "Documenting the time and amount of each void helps catch urinary retention early.", "topic": "Fundamentals"},
-  {"word": "ENEMA", "clue": "Rectal instillation of fluid to relieve constipation or prep for a procedure", "rationale": "A cleansing enema works by stimulating peristalsis and softening stool.", "topic": "Fundamentals"},
-  {"word": "JUSTICE", "clue": "Ethical principle of fair and equitable treatment of all patients", "rationale": "Justice guides nurses to allocate care and resources without bias.", "topic": "Fundamentals"},
-  {"word": "SYNCOPE", "clue": "Brief loss of consciousness from reduced cerebral blood flow", "rationale": "Orthostatic syncope is why nurses dangle patients before first ambulation.", "topic": "Fundamentals"},
-  {"word": "PYREXIA", "clue": "Clinical term for fever", "rationale": "Pyrexia above 38\u00b0C (100.4\u00b0F) warrants reassessment and possibly an antipyretic.", "topic": "Fundamentals"},
-  {"word": "DYSURIA", "clue": "Painful or difficult urination", "rationale": "Dysuria with urgency and frequency is the classic UTI triad.", "topic": "Fundamentals"},
-  {"word": "PURPURA", "clue": "Purple skin discoloration from bleeding under the skin, larger than petechiae", "rationale": "Purpura can signal a clotting disorder or anticoagulant toxicity.", "topic": "Fundamentals"},
-  {"word": "CACHEXIA", "clue": "Severe wasting and muscle loss seen in chronic illness", "rationale": "Cachexia reflects a catabolic state that calorie counts alone can't reverse.", "topic": "Fundamentals"},
-  {"word": "HEMATOMA", "clue": "Localized collection of clotted blood under the skin", "rationale": "An expanding hematoma after a procedure can signal active bleeding.", "topic": "Fundamentals"},
-  {"word": "ABRASION", "clue": "Superficial skin injury from scraping, like a rug burn", "rationale": "Even a minor abrasion needs cleaning to prevent secondary infection.", "topic": "Fundamentals"},
-  {"word": "ADVOCACY", "clue": "Nurse's role of speaking up for a patient's wishes and rights", "rationale": "Patient advocacy is core to the nurse's ethical and legal scope of practice.", "topic": "Fundamentals"},
-  {"word": "CATHETER", "clue": "Tube inserted to drain the bladder", "rationale": "An indwelling catheter raises CAUTI risk, so it's removed as soon as possible.", "topic": "Fundamentals"},
-  {"word": "NOCTURIA", "clue": "Waking at night to urinate", "rationale": "New-onset nocturia in an older adult can point to heart failure or BPH.", "topic": "Fundamentals"},
-  {"word": "DYSPHAGIA", "clue": "Difficulty swallowing that raises aspiration risk", "rationale": "Dysphagia screening before oral intake helps prevent aspiration pneumonia.", "topic": "Fundamentals"},
-  {"word": "IMPACTION", "clue": "Hardened, immovable mass of stool stuck in the rectum", "rationale": "A fecal impaction can paradoxically cause liquid stool to leak around it.", "topic": "Fundamentals"},
-  {"word": "PETECHIAE", "clue": "Tiny pinpoint red or purple spots from capillary bleeding", "rationale": "New petechiae can be an early sign of thrombocytopenia.", "topic": "Fundamentals"},
-  {"word": "LITHOTOMY", "clue": "Position with legs raised and supported in stirrups", "rationale": "Lithotomy position is used for pelvic exams and vaginal deliveries.", "topic": "Fundamentals"},
-  {"word": "ELOPEMENT", "clue": "When a confused patient leaves a unit unsupervised", "rationale": "Elopement risk is why wandering patients get door alarms and frequent checks.", "topic": "Fundamentals"},
-  {"word": "SECLUSION", "clue": "Confining a patient alone for safety, as a last-resort intervention", "rationale": "Seclusion requires strict time limits, documentation, and the least-restrictive standard.", "topic": "Fundamentals"},
-  {"word": "ASPIRATION", "clue": "Inhalation of food, fluid, or secretions into the airway", "rationale": "Upright positioning during meals lowers aspiration risk in dysphagia patients.", "topic": "Fundamentals"},
-  {"word": "FLATULENCE", "clue": "Passage of intestinal gas", "rationale": "Early flatulence after abdominal surgery signals the return of bowel motility.", "topic": "Fundamentals"},
-  {"word": "ECCHYMOSIS", "clue": "Bruise; blood leaking into tissue from broken vessels", "rationale": "Ecchymosis that appears without trauma can flag a bleeding or clotting problem.", "topic": "Fundamentals"},
-  {"word": "LACERATION", "clue": "Jagged, torn wound through the skin", "rationale": "A deep laceration is assessed for bleeding control before closure.", "topic": "Fundamentals"},
-  {"word": "EXCORIATION", "clue": "Linear scratch or raw area from scratching or friction", "rationale": "Excoriation from diarrhea or incontinence needs a barrier cream to protect skin.", "topic": "Fundamentals"},
-  {"word": "MALPRACTICE", "clue": "Professional negligence that breaches the standard of care and causes harm", "rationale": "Malpractice requires duty, breach, causation, and damages \u2014 the four elements of negligence.", "topic": "Fundamentals"},
-  {"word": "GASTROSTOMY", "clue": "Surgically created opening into the stomach for feeding", "rationale": "A gastrostomy (G-tube) is used for long-term enteral nutrition.", "topic": "Fundamentals"},
-  {"word": "NASOGASTRIC", "clue": "Describes a tube passed through the nose into the stomach", "rationale": "Checking nasogastric tube placement before feeding helps prevent aspiration.", "topic": "Fundamentals"}
+  {
+    "word": "RUBEOLA",
+    "clue": "Viral illness also called measles, marked by Koplik spots and a cephalocaudal rash",
+    "rationale": "Caused by a paramyxovirus and prevented by the MMR vaccine.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "MUMPS",
+    "clue": "Paramyxovirus infection causing painful swelling of the parotid glands",
+    "rationale": "Watch for orchitis as a complication in post-pubertal males.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ROSEOLA",
+    "clue": "Childhood illness with several days of high fever, followed by a rash once the fever breaks",
+    "rationale": "Caused by human herpesvirus 6; the classic teaching point is fever first, then rash.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "OTITIS",
+    "clue": "Middle ear infection common in infants because their eustachian tube is short and horizontal",
+    "rationale": "Feeding infants in an upright position helps keep fluid from pooling in the eustachian tube.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "PETECHIAE",
+    "clue": "Pinpoint red-purple spots on the skin that do not blanch with pressure",
+    "rationale": "A red-flag sign of meningococcemia or thrombocytopenia in a febrile child.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ACROCYANOSIS",
+    "clue": "Bluish discoloration of a newborn's hands and feet that is a normal finding in the first day of life",
+    "rationale": "Differentiate from central cyanosis, which is always an abnormal finding.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "VERNIX",
+    "clue": "Waxy white coating that protects fetal skin in utero",
+    "rationale": "A normal newborn finding, not a sign of infection, that thins as gestational age increases.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "LANUGO",
+    "clue": "Fine, soft hair covering a newborn, often more prominent in preterm infants",
+    "rationale": "More lanugo at birth generally signals an earlier gestational age.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "MILIA",
+    "clue": "Tiny white papules on a newborn's nose and chin from blocked sebaceous glands",
+    "rationale": "They resolve on their own, so reassure parents not to squeeze them.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "CEPHALOHEMATOMA",
+    "clue": "Newborn scalp bleeding beneath the periosteum that does not cross suture lines",
+    "rationale": "Contrast with caput succedaneum, which does cross suture lines and is present at birth.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "COARCTATION",
+    "clue": "Narrowing of the aorta that causes higher blood pressure in the arms than in the legs",
+    "rationale": "Classic assessment finding is absent or weak femoral pulses.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "TRANSPOSITION",
+    "clue": "Congenital heart defect in which the aorta and pulmonary artery are swapped",
+    "rationale": "Incompatible with life unless a shunt, such as a PDA, allows blood to mix.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "BRADYCARDIA",
+    "clue": "Heart rate below the normal range for age, an ominous sign of hypoxia in infants",
+    "rationale": "In infants, a falling heart rate (not a rising one) often signals impending arrest.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "GREENSTICK",
+    "clue": "Incomplete bone fracture typical in children because their bones are flexible and porous",
+    "rationale": "The bone bends and partially breaks, like a young, green tree branch.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "NURSEMAID",
+    "clue": "Type of elbow subluxation caused by a sudden pull on a young child's arm",
+    "rationale": "Reduce it with gentle supination and flexion of the forearm.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "TORTICOLLIS",
+    "clue": "Twisted neck from a shortened sternocleidomastoid muscle, tilting the head to one side",
+    "rationale": "Treated with positioning and stretching exercises started early in infancy.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ORTOLANI",
+    "clue": "Maneuver that abducts a flexed hip to feel a 'clunk' when checking for developmental hip dysplasia",
+    "rationale": "A positive sign means a dislocated hip is being reduced back into the socket.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "OMPHALOCELE",
+    "clue": "Congenital defect where abdominal organs protrude through the umbilicus, covered by a sac",
+    "rationale": "Unlike gastroschisis, the herniated organs stay covered by a protective membrane.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "GASTROSCHISIS",
+    "clue": "Congenital abdominal wall defect with uncovered, exposed bowel beside the umbilicus",
+    "rationale": "Cover exposed bowel in sterile, warm saline dressings and plastic wrap right after birth.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "HYPOTONIA",
+    "clue": "Decreased muscle tone producing a 'floppy baby' appearance",
+    "rationale": "A classic finding in conditions such as Down syndrome or infant botulism.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "PINWORM",
+    "clue": "Intestinal parasite causing intense nighttime anal itching in children",
+    "rationale": "Diagnosed with the 'tape test' performed first thing in the morning.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "SEPARATION",
+    "clue": "Type of anxiety toddlers show when a parent leaves, described in protest, despair, and detachment stages",
+    "rationale": "Peaks in the second half of infancy through the toddler years.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "AUTONOMY",
+    "clue": "Erikson's psychosocial task for toddlers: independence versus shame and doubt",
+    "rationale": "Letting toddlers make small, safe choices supports this developmental task.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "INDUSTRY",
+    "clue": "Erikson's psychosocial task for school-age children: competence versus inferiority",
+    "rationale": "Encourage mastery activities like schoolwork, sports, and hobbies at this age.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "EGOCENTRISM",
+    "clue": "Piaget's term for a young child's difficulty seeing a situation from another's point of view",
+    "rationale": "Typical of the preoperational stage, roughly ages 2 to 7.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "PARALLEL",
+    "clue": "Type of play where toddlers play beside, rather than with, each other",
+    "rationale": "A normal stage that precedes cooperative play, which emerges around preschool age.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "HEPATITIS",
+    "clue": "Vaccine-preventable liver infection whose first dose is given at birth on the childhood schedule",
+    "rationale": "The hepatitis B vaccine series starts in the newborn period.",
+    "topic": "Pediatrics"
+  },
+  {
+    "word": "ABUSE",
+    "clue": "Assessment concern raised by bruising patterns or injuries that don't match the history given",
+    "rationale": "Nurses are mandated reporters when non-accidental trauma is suspected.",
+    "topic": "Pediatrics"
+  }
 ]
